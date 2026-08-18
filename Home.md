@@ -2,27 +2,27 @@
 
 ---
 
-## What is XR — eXtended Reality?
+# What is XR - eXtended Reality?
 
-*From [https://www.interaction-design.org/literature/topics/extended-reality-xr](https://www.interaction-design.org/literature/topics/extended-reality-xr)*
+*Source: [https://www.interaction-design.org/literature/topics/extended-reality-xr](https://www.interaction-design.org/literature/topics/extended-reality-xr)*
 
-Extended reality (XR) is an umbrella term for any technology that alters reality by adding digital elements to the *physical* or *real-world environment* to any extent and includes, but is not limited to, augmented reality (AR), mixed reality (MR) and virtual reality (VR).
+Extended reality (XR) is an umbrella term for any technology that alters reality by adding digital elements to the physical or real-world environment to any extent and includes, but is not limited to, augmented reality (AR), mixed reality (MR) and virtual reality (VR).
 
-Any new technology that blends the physical and virtual world will also be categorized as XR. The "X" in XR stands for any variable—any letter of the alphabet—that may be used in the future for such technologies.
+Any new technology that blends the physical and virtual world will also be categorized as XR. The “X” in XR stands for any variable—any letter of the alphabet—that may be used in the future for such technologies.
 
-![XR Diagram — Venn diagram showing AR, MR, and VR as overlapping circles inside the Extended Reality umbrella](images/xr-diagram.png)
+![image216](images/image216.png)
 
-*© Laia Tremosa and the Interaction Design Foundation*
+© Laia Tremosa and the Interaction Design Foundation
 
----
 
 ## History of VR
 
-*From [https://virtualspeech.com/blog/history-of-vr](https://virtualspeech.com/blog/history-of-vr)*
+*Source: [https://virtualspeech.com/blog/history-of-vr](https://virtualspeech.com/blog/history-of-vr)*
 
-![Wheatstone stereoscope device — 1838 mirror-based stereoscope apparatus](images/wheatstone-stereoscope.png)
+![image149](images/image149.png)
 
-### 1838
+
+#### 1838
 
 Sir Charles Wheatstone was the first to describe [stereopsis](https://en.wikipedia.org/wiki/Stereopsis) in 1838 and was awarded the Royal Medal of the Royal Society in 1840 for his explanation of binocular vision, a research which led him to construct the stereoscope.
 
@@ -30,41 +30,44 @@ The research demonstrated that the brain combines two photographs (one eye viewi
 
 This technology enabled Wheatstone to create the earliest type of stereoscope. It used a pair of mirrors at 45 degree angles to the user's eyes, each reflecting a picture located off to the side.
 
+
 ### Stereoscopy
 
-Stereoscopy (also called stereoscopics, or stereo imaging) is a technique for creating or enhancing the [illusion of depth](https://en.wikipedia.org/wiki/Depth_perception) in an image by means of [stereopsis](https://en.wikipedia.org/wiki/Stereopsis) for [binocular vision](https://en.wikipedia.org/wiki/Binocular_vision). The word stereoscopy derives from Greek στερεός (stereos) 'firm, solid', and σκοπέω (skopeō) 'to look, to see'. Any stereoscopic image is called a stereogram.
+Stereoscopy (also called stereoscopics, or stereo imaging) is a technique for creating or enhancing the illusion of depth in an image by means of stereopsis for binocular vision.[2] The word stereoscopy derives from Greek στερεός (stereos) 'firm, solid', and σκοπέω (skopeō) 'to look, to see'.[3][4] Any stereoscopic image is called a stereogram. Originally, stereogram referred to a pair of stereo images which could be viewed using a stereoscope.
+
 
 #### Early Stereoscopes
 
-| Stereoscope Viewer | Stereo Photo Card |
-|---|---|
-| ![Early wooden stereoscope viewer with dual lenses](images/early-stereoscope.png) | ![Stereoscopic card showing Niagara suspension bridge interior](images/stereo-card.png) |
+| ![image198](images/image198.png) | ![image55](images/image55.png) |
+| --- | --- |
+
 
 #### Viewmaster
 
-| Viewmaster Device | Viewmaster Reel |
-|---|---|
-| ![Red Viewmaster toy device](images/viewmaster-device.png) | ![Viewmaster circular reel with images of Toronto](images/viewmaster-reel.png) |
+| ![image49](images/image49.png) | ![image31](images/image31.png) |
+| --- | --- |
 
-![Early head-mounted display prototype — black and white photo of man wearing a bulky HMD device](images/early-hmd.png)
+![image117](images/image117.png)
 
-### 1968
 
-Sutherland, with his student Bob Sproull, created the first virtual reality HMD, named [The Sword of Damocles](https://en.wikipedia.org/wiki/The_Sword_of_Damocles_(virtual_reality)). This head-mount connected to a computer rather than a camera and was quite primitive as it could only show simple virtual wire-frame shapes.
+#### 1968
+
+Sutherland, with his student Bob Sproull, created the first virtual reality HMD, named [The Sword of Damocles](https://en.wikipedia.org/wiki/The_Sword_of_Damocles_(virtual_reality)&sa=D&source=editors&ust=1787070371403059&usg=AOvVaw07Ay5Bf8b184sR8pC1jWzR). This head-mount connected to a computer rather than a camera and was quite primitive as it could only show simple virtual wire-frame shapes.
 
 These 3D models changed perspective when the user moved their head due to the tracking system. It was never developed beyond a lab project because it was too heavy for users to comfortably wear; they had to be strapped in because it was suspended from the ceiling.
 
-![Sword of Damocles VR system — early 1980s user wearing a large VR headset with data glove connected to computer equipment](images/sword-of-damocles.png)
+![image98](images/image98.png)
 
-### 1985
 
-Jaron Lanier and Thomas Zimmerman founded VPL Research, Inc. This company is known as the first company to sell VR goggles and gloves. They developed a range of VR equipment, such as the DataGlove, EyePhone HMD and the Audio Sphere.
+#### 1985
 
-### 1995 — Nintendo Virtual Boy
+Jaron Lanier and Thomas Zimmerman founded VPL Research, Inc. This company is known as the first company to sell VR goggles and gloves. They developed a range of VR equipment, such as, the DataGlove, EyePhone HMD and the Audio Sphere.
 
-| Virtual Boy Game Screen | Virtual Boy Console |
-|---|---|
-| ![Red monochrome Virtual Boy game screenshot showing tennis](images/virtual-boy-game.png) | ![Nintendo Virtual Boy console on stand with controller](images/virtual-boy-console.png) |
+| ![image171](images/image171.jpg) | ![image66](images/image66.jpg) |
+| --- | --- |
+
+
+#### 1995
 
 Nintendo launched the Virtual Boy console which played 3D monochrome video games. It was the first portable console to display 3D graphics. But it was a commercial failure due to:
 
@@ -72,1407 +75,1342 @@ Nintendo launched the Virtual Boy console which played 3D monochrome video games
 - The lack of software support
 - It wasn't comfortable to use
 
-### 1995 — QuickTime VR
 
-QuickTime VR (also known as QTVR) is an image file format developed by [Apple Inc.](https://en.wikipedia.org/wiki/Apple_Inc.) for [QuickTime](https://en.wikipedia.org/wiki/QuickTime), and discontinued along with QuickTime 7. It allows the creation and viewing of [VR photography](https://en.wikipedia.org/wiki/VR_photography), photographically captured [panoramas](https://en.wikipedia.org/wiki/Panorama), and the viewing of objects photographed from multiple angles.
+#### 1995
 
-![QuickTime VR Authoring Studio box — Mac OS software package](images/quicktime-vr.png)
+QuickTime VR (also known as QTVR) is an image file format developed by[ Apple Inc.](https://en.wikipedia.org/wiki/Apple_Inc.) for[ QuickTime](https://en.wikipedia.org/wiki/QuickTime), and discontinued along with QuickTime 7. It allows the creation and viewing of[ VR photography](https://en.wikipedia.org/wiki/VR_photography), photographically captured[ panoramas](https://en.wikipedia.org/wiki/Panorama), and the viewing of objects photographed from multiple angles.
 
-### 2007
+![image191](images/image191.png)
 
-Google introduced Street View. [Immersive Media](https://en.wikipedia.org/wiki/Immersive_Media) was identified as the contractor that captured the imagery for four of the five cities initially mapped by Street View, using its patented dodecahedral camera array on a moving car.
 
-### 2010
+#### 2007
+
+```
+Google introduced Street View.
+Immersive Media was identified as the contractor that captured the imagery for four of the five cities initially mapped by Street View, using its patented dodecahedral camera array on a moving car.
+```
+
+
+#### 2010
 
 Google introduced a stereoscopic 3D mode for Street View.
 
 Palmer Luckey, an 18-year-old entrepreneur, created the first prototype of the Oculus Rift headset. It featured a 90-degree field of vision, which had never been seen before, and relied on a computer's processing power to deliver the images. This new development boosted and refreshed interest in VR.
 
-### 2012
+
+#### 2012
 
 Luckey launched a Kickstarter campaign for the Oculus Rift which raised $2.4 million.
 
-![Oculus Rift Kickstarter — "Step Into the Game" campaign page showing the headset with pre-order button](images/oculus-kickstarter.png)
+![Oculus Rift on Kickstarter](images/image182.jpg)
 
-### 2014
 
-- Facebook bought the Oculus VR company for $2 billion.
-- Sony announced that they were working on **Project Morpheus**, a VR headset for the PlayStation 4 (PS4).
-- Google released the **Cardboard** — a low-cost and do-it-yourself stereoscopic viewer for smartphones.
-- Samsung announced the **Samsung Gear VR**, a headset that uses a Samsung Galaxy smartphone as a viewer.
+#### 2014
 
-*From [https://www.intel.com/content/www/us/en/tech-tips-and-tricks/virtual-reality-vs-augmented-reality.html](https://www.intel.com/content/www/us/en/tech-tips-and-tricks/virtual-reality-vs-augmented-reality.html)*
+Facebook bought the Oculus VR company for $2 billion.
 
----
+Sony announced that they were working on Project Morpheus, a VR headset for the PlayStation 4 (PS4).
+
+Google released the Cardboard - a low-cost and do-it-yourself stereoscopic viewer for smartphones.
+
+Samsung announced the Samsung Gear VR, a headset that uses a Samsung Galaxy smartphone as a viewer.
+
+*Source: [https://www.intel.com/content/www/us/en/tech-tips-and-tricks/virtual-reality-vs-augmented-reality.htm](https://www.intel.com/content/www/us/en/tech-tips-and-tricks/virtual-reality-vs-augmented-reality.htm)*
+
 
 ## Hardware/Software Terminology
 
-### Pass-Through
+Pass-Through
 
-In VR, certain headsets allow you to access built-in cameras that give you access to view outside of your headset, allowing for mixed reality applications. Headsets may be capable of full color RGB or grayscale.
+- In VR, certain headsets allow you to access builtin cameras that give you access to view outside of your headset, allowing for mixed reality applications. Headsets may be capable of full color RGB or grayscale.
 
-![Passthrough API on Oculus Quest 2 — grayscale view of a real-world desk with virtual objects overlaid](images/passthrough-api.png)
+| ![image114](images/image114.png) | ![image51](images/image51.png) |
+| --- | --- |
 
-![Passthrough demo — man using Quest 2 headset with hands visible in passthrough mode](images/passthrough-demo.png)
-
-### Frames per Second (FPS)
+Frames per second (FPS)
 
 - Frequency at which a system can display consecutive images, or frames
-- Without a high and constant frame rate (greater than 60 FPS), the motion won't look right, and you could even feel sick
+- Without a high and constant frame rate (greater than 60 FPS), the motion won’t look right, and you could even feel sick
 
-### Field of View
+Field of View
 
 - The angle of the observable world that can be seen
 - If the window of view is too narrow, you could end up making unnatural head rotations
 
-### Degrees of Freedom (DoF)
+Degrees of Freedom (DoF)
 
 - The number of directions that an object can move or rotate. The six degrees of freedom are pitch, roll, yaw, left and right, forward and backward, up and down
 - More DoFs allow you to move more naturally in VR
 
-[Degrees of Freedom (DoF): 3-DoF vs 6-DoF (VR Example)](https://www.youtube.com/watch?v=jZr5KK7Z3bM&t=74s)
+[ Degrees of Freedom (DoF): 3-DoF vs 6-DoF (VR Example) ](https://www.youtube.com/watch?v=jZr5KK7Z3bM&t=74s)
 
-![3-DoF vs 6-DoF diagram — figure showing rotation-only (3DoF) vs full positional tracking (6DoF)](images/dof-diagram.png)
+![image181](images/image181.png)From [https://virtualspeech.com/blog/degrees-of-freedom-vr](https://virtualspeech.com/blog/degrees-of-freedom-vr)
 
-*From [https://virtualspeech.com/blog/degrees-of-freedom-vr](https://virtualspeech.com/blog/degrees-of-freedom-vr)*
-
-### Latency
+Latency
 
 - The amount of time it takes a system to react/respond to movements or commands
-- Latency is critical when it comes to the presence inside Virtual Reality — if the system doesn't respond instantly, it doesn't feel real
+- Latency is critical when it comes to the presence inside Virtual Reality—if the system doesn’t respond instantly, it doesn’t feel real
 
----
 
 ## Virtual Reality
 
-VR is the most widely known of these technologies. It is fully immersive, which tricks your senses into thinking you're in a different environment or world apart from the real world. Using a head-mounted display (HMD) or headset, you'll experience a computer-generated world of imagery and sounds in which you can manipulate objects and move around using haptic controllers while tethered to a console or PC.
+```
+VR is the most widely known of these technologies. It is fully immersive, which tricks your senses into thinking you’re in a different environment or world apart from the real world. Using a head-mounted display (HMD) or headset, you’ll experience a computer-generated world of imagery and sounds in which you can manipulate objects and move around using haptic controllers while tethered to a console or PC.
+```
+
 
 ### Available Headsets
 
-| Headset | Headset | Headset |
-|---|---|---|
-| **Meta Quest Pro 3** ![Meta Quest 3 white headset with controllers](images/meta-quest-3.png) | **Oculus Quest 2** ![Oculus Quest 2 white headset with controllers](images/oculus-quest-2.png) | **Meta Quest Pro** ![Meta Quest Pro dark headset with controllers](images/meta-quest-pro.png) |
-| **Apple Vision Pro** ![Apple Vision Pro sleek dark headset front view](images/apple-vision-pro.png) | **Vive XR Elite** ![HTC Vive XR Elite headset with controllers](images/vive-xr-elite.png) | **Vive Focus 3** ![HTC Vive Focus 3 black standalone headset](images/vive-focus-3.png) |
-| **Pico 4** ![Pico 4 white standalone headset with ring controllers](images/pico-4.png) | **Pico Neo 3** ![Pico Neo 3 white headset](images/pico-neo-3.png) | **Steam VR (HTC Vive)** ![HTC Vive headset with base stations and controllers](images/steam-vr.png) |
+| ![image13](images/image13.jpg) | ![image128](images/image128.png) | ![image30](images/image30.png) |
+| --- | --- | --- |
+| ![image110](images/image110.png) | ![image85](images/image85.png) | ![image78](images/image78.png) |
+| ![image104](images/image104.jpg) | ![image91](images/image91.png) | ![image143](images/image143.png) |
+| Legacy |  |  |
+| ![image141](images/image141.png) | ![image176](images/image176.png) | ![image119](images/image119.png) |
+| ![image37](images/image37.png) | ![image86](images/image86.png) | ![image43](images/image43.png) |
+| ![image48](images/image48.png) |  |  |
 
-#### Legacy Headsets
-
-| | | |
-|---|---|---|
-| Vive Pro ![HTC Vive Pro blue headset](images/vive-pro.png) | Vive Cosmos | Vive Focus |
-| Oculus Quest | Oculus Rift S | Pico Neo 2 |
-| Pico G2 4K | | |
-
----
 
 ## Mobile Augmented Reality
 
-AR overlays digital information on real-world elements. Pokémon GO is among the best-known examples. Augmented reality keeps the real world central but enhances it with other digital details, layering new strata of perception, and supplementing your reality or environment.
+AR overlays digital information on real-world elements. Pokémon GO* is among the best-known examples. Augmented reality keeps the real world central but enhances it with other digital details, layering new strata of perception, andAdn supplementing your reality or environment.
 
-| Apple iPad | Google Pixel 4a | Google Pixel 6 |
-|---|---|---|
+| ![image16](images/image16.png) | ![image202](images/image202.png) | ![image165](images/image165.png) |
+| --- | --- | --- |
 
----
 
 ## Mixed Reality
 
+```
 MR brings together real world and digital elements. In mixed reality, you interact with and manipulate both physical and virtual items and environments, using next-generation sensing and imaging technologies. Mixed Reality allows you to see and immerse yourself in the world around you even as you interact with a virtual environment using your own hands—all without ever removing your headset. It provides the ability to have one foot (or hand) in the real world, and the other in an imaginary place, breaking down basic concepts between real and imaginary, offering an experience that can change the way you game and work today.
+```
+
 
 ### Headsets
 
-| | | |
-|---|---|---|
-| Magic Leap One | Nreal Air | Microsoft Hololens 2 |
-| Tilt Five Augmented Reality System Kit | Meta Quest Pro 3 | Meta Quest Pro |
-| Vive XR Elite | Pico 4 | Apple Vision Pro |
+| ![image106](images/image106.png) | ![image122](images/image122.png) | ![image134](images/image134.png) |
+| --- | --- | --- |
+| ![image204](images/image204.jpg) | ![image13](images/image13.jpg) | ![image30](images/image30.png) |
+| ![image85](images/image85.png) | ![image104](images/image104.jpg) | ![image110](images/image110.png) |
 
----
 
 ## XR Devices
 
-| | | |
-|---|---|---|
-| Microsoft Azure Kinect | Emotiv | Intel Realsense Depth Camera |
-| Leap Motion | Tobii Eye Tracker | Vive Trackers |
-| Vive Wrist Trackers | Perception Neuron Body Trackers | |
+| ![image7](images/image7.png) | ![image1](images/image1.png) | ![image46](images/image46.png) |
+| --- | --- | --- |
+| ![image212](images/image212.png) | ![image218](images/image218.png) | ![image83](images/image83.png) |
+| ![image169](images/image169.png) | ![image58](images/image58.png) |  |
 
----
 
 ## Assets Creation
 
+
 ### 3D Modeling Terms
 
-| Term | Description |
-|---|---|
-| **Mesh** | 3D objects are composed of polygons. Vertices, Edges, and faces determine the shape of a 3D model |
-| **Texture Mapping** | Refers to the process two-dimensional surface is placed around a 3D object to simulate certain material |
-| **Rendering** | Refers to the process of adding texture maps, light sources, and other filters to create a final product |
-| **Point Cloud** | A point cloud is a discrete set of data points in space. The points may represent a 3D shape or object. Each point position has its set of Cartesian coordinates (X, Y, Z). Point clouds are generally produced by 3D scanners or by photogrammetry software |
+| Mesh3D objects are composed of polygons. Vertices, Edges, and faces determine the shape of a 3d model | ![image9](images/image9.png) |
+| --- | --- |
+| Texture MappingRefers to the process two-dimensional surface is placed around a 3D object to simulate certain material. | ![image170](images/image170.png) |
+| RenderingRefers to the process of adding texture maps, light sources, and other filters to create a final product | ![image135](images/image135.png) |
+| Point CloudA point cloud is a discrete set of data points in space. The points may represent a 3D shape or object. Each point position has its set of Cartesian coordinates (X, Y, Z).Point clouds are generally produced by 3D scanners or by photogrammetry software | ![image163](images/image163.png) |
 
-### [3D Sculpting/Modeling](https://i.materialise.com/blog/en/3d-modeling-terms/)
 
-- **Polygon Modeling** – Vertices, Edges, and Faces
-- **NURBS Modeling** – Uses Paths
-- **Subdivisions Surfaces/NURMS Modeling** – subdivides polygonal faces to make smoother
-- **Solid Modeling** – Used for generating parts used in rapid prototyping and manufacturing
+### 3D Sculpting/Modeling
+
+- Polygon Modeling – Vertices, Edges, and Faces
+- NURBS Modeling - Uses Paths
+- Subdivisions Surfaces/NURMS Modeling – subdivides polygonal faces to make smoother
+- Solid Modeling – Used for generating parts used in rapid prototyping and manufacturing
+
 
 #### Common 3D Modeling Software
 
-**NURBS/NURMS**
+NURBS/NURMS
+
 - Autodesk Maya
 - 3DS Max
 - Blender
 - Cinema 4D
 
-**Sculpting**
+Sculpting
+
 - Mudbox
 - ZBrush
 
-**Parts Modeling**
+Parts Modeling
+
 - Rhino3D
 - Solidworks
 - Onshape
 
----
 
-## 3D Scanning
+## 3D scanning
+
 
 ### Photogrammetry
 
+```
 Photogrammetry is the process of taking multiple images of an object or space and using specialized software to recreate a digital 3D object or space.
+```
 
-*From [https://all3dp.com/1/best-photogrammetry-software/](https://all3dp.com/1/best-photogrammetry-software/)*
+| ![image121](images/image121.png) | ![image221](images/image221.png) |
+| --- | --- |
+
+*Source: [https://all3dp.com/1/best-photogrammetry-software/](https://all3dp.com/1/best-photogrammetry-software/)*
+
 
 #### Software
 
-- [RealityCapture](https://all3dp.com/1/best-photogrammetry-software/#realitycapture) and [Realityscan](https://www.unrealengine.com/en-US/realityscan)
-- [Meshroom](https://all3dp.com/1/best-photogrammetry-software/#meshroom)
-- [Autodesk ReCap](https://all3dp.com/1/best-photogrammetry-software/#autodesk-recap)
-- [Agisoft Metashape](https://all3dp.com/1/best-photogrammetry-software/#agisoft-metashape)
-- [Pix4Dmapper](https://all3dp.com/1/best-photogrammetry-software/#pix4dmapper)
+- RealityCapture and Realityscan
+- Meshroom
+- Autodesk ReCap
+- Agisoft Metashape
+- Pix4Dmapper
+
 
 ### Hardware Scanners
 
 These scanners use cameras to pick up the distance of pixels of Laser or Structured UV or Light patterns to generate a 3D object or space.
 
-| Scanner Type | Model |
-|---|---|
-| **Structured Light** | Shining Einscan Pro 2x |
-| **UV Structured Light** | Shining Einstar |
-| **Laser (LIDAR)** | Leica RTC360, iPad Pro |
+| ![image147](images/image147.png) | ![image186](images/image186.png) | ![image57](images/image57.png) |
+| --- | --- | --- |
+
 
 ### Assets Resources
 
-- [https://assetstore.unity.com/](https://assetstore.unity.com/)
-- [https://sketchfab.com](https://sketchfab.com/)
-- [https://www.turbosquid.com/](https://www.turbosquid.com/)
-- [https://www.cgtrader.com/](https://www.cgtrader.com/)
-- [https://stock.adobe.com](https://stock.adobe.com/)
-- [http://www.sweethome3d.com/freeModels.jsp](http://www.sweethome3d.com/freeModels.jsp)
-- [https://sketchfab.com/DigitalLife3D/models](https://sketchfab.com/DigitalLife3D/models)
+- https://assetstore.unity.com/
+- https://sketchfab.com
+- https://www.turbosquid.com/
+- https://www.cgtrader.com/
+- https://stock.adobe.com
+- http://www.sweethome3d.com/freeModels.jsp
+- https://sketchfab.com/DigitalLife3D/models
 
-### Digital Asset Files for Unity
 
-- [.fbx](https://www.autodesk.com/products/fbx/overview)
-- [.dae (Collada)](https://www.khronos.org/collada/)
+### Digital Asset files for Unity
+
+- .fbx
+- .dae (Collada)
 - .dxf
 - .obj
 
-### AI Generated & NeRF
 
-#### What is NeRF
+### AI Generated & Nerf
 
-*From [https://blogs.nvidia.com/blog/2022/03/25/instant-nerf-research-3d-ai/](https://blogs.nvidia.com/blog/2022/03/25/instant-nerf-research-3d-ai/)*
 
-- **Luma AI** — [https://lumalabs.ai/](https://lumalabs.ai/)
-- [Luma AI Imagine](https://captures.lumalabs.ai/imagine)
-- [Luma Genie](https://lumalabs.ai/genie)
-- [Meshy](https://app.meshy.ai/)
-- [BlockadeSkybox AI labs skybox](https://skybox.blockadelabs.com/)
-- [https://www.manyworlds.run/](https://www.manyworlds.run/)
-- [Marble.ai](https://marble.worldlabs.ai/)
-- [Move.ai](https://www.move.ai/)
+#### What is Nerf
 
----
+```
+From  https://blogs.nvidia.com/blog/2022/03/25/instant-nerf-research-3d-ai/
+Luma AI - https://lumalabs.ai/
+https://captures.lumalabs.ai/imagine
+```
 
-## Getting Started with Unity
+![image95](images/image95.png)
 
-### Setting Up the Environment
+```
+https://lumalabs.ai/embed/84c209d9-e641-4ea9-aae0-dd3d8888afe5?mode=video&background=%23ffffff&color=%23000000&showTitle=true&loadBg=true&logoPosition=bottom-left&infoPosition=bottom-right&cinematicVideo=undefined&showMenu=false
+```
 
-#### Download and Install Unity Hub
+[Luma Genie](https://lumalabs.ai/genie)
 
-- [https://store.unity.com/](https://store.unity.com/)
-- Choose **Personal version** (free), Experienced Users, and download Unity Hub
+![image123](images/image123.png)
+
+[Meshy](https://app.meshy.ai)
+
+![image40](images/image40.png)
+
+[BlockadeSkybox AI labs skybox](https://skybox.blockadelabs.com/)
+
+![image50](images/image50.png)
+
+[https://www.manyworlds.run/](https://www.manyworlds.run/)
+
+![image23](images/image23.png)
+
+[Marble.ai](https://marble.worldlabs.ai/)
+
+![image156](images/image156.png)
+
+[Move.ai](https://www.move.a)
+
+![image56](images/image56.png)
+
+
+# Getting Started with Unity
+
+
+## Setting Up the Environment
+
+![image113](images/image113.png)
+
+
+### Download and Install Unity Hub
+
+- https://store.unity.com/
+- Choose Personal version (free), Experienced Users, and download Unity Hub.
 - The Student version gives you access to more features
 
-### Install a Version of Unity in Unity Hub
+![image206](images/image206.png)
 
-1. Open Unity Hub
-2. Install **Unity 6.2 (6000.2.0f1)**
 
-#### Add Modules
+## Install a version of Unity in Unity Hub
+
+![image20](images/image20.png)
+
+
+### Add Modules
 
 Modules are only necessary if you are building applications for a specific device. You can deselect installing Microsoft Visual Studio Community 2019 and Documentation.
 
-### Download and Install [Visual Studio Code](https://code.visualstudio.com/)
+![image87](images/image87.png)
 
-### Creating a Unity Project
+
+## Download and install Visual Studio Code
+
+![image185](images/image185.png)
+
+
+## Creating a Unity Project
 
 - Select your Unity Version
-- Template ⟹ **Universal 3D**
-- Unity Organization ⟹ Default Email
+- Template => Universal 3D
+- Unity Organization => Default Email
 - Project Name
-- Location *(Ensure that folder is not backed up in the cloud)*
+- Location (Ensure that folder is not backed up in the cloud)
 
-### Unity Interface
+![image75](images/image75.png)
 
-| Panel | Description |
-|---|---|
-| **Project/Console Panel** | Manage assets and view debug output |
-| **Hierarchy** | Lists all GameObjects in the scene |
-| **Inspector** | View and edit properties of selected GameObject |
-| **Scene/Game View** | Visual editor and runtime preview |
 
-### Toolbar
+## Unity Interface
 
-| Tool | Description |
-|---|---|
-| **A. Hand Tool** | Pan through scene |
-| **B. Move Tool** | Move Object XYZ Axis |
-| **C. Rotate Tool** | Rotate Object XYZ Axis |
-| **D. Scale Tool** | Scale Object XYZ Axis |
-| **E. Rect Tool** | Adjust boundaries of Canvas Objects |
-| **F. Move, Rotate, Scale Tool** | Combines tools |
+![image213](images/image213.png)
 
-### Scene, Camera, and Light
+| ![image102](images/image102.png) | ToolbarA. Hand Tool – Pan through sceneB. Move Tool – Move Object XYZ AxisC. Rotate Tool – Rotate Object XYZ AxisD. Scale Tool – Scale Object XYZ AxisE. Rect Tool – Adjust boundaries of Canvas ObjectsF. Move, Rotate, Scale Tool – Combines tools |
+| --- | --- |
+
+
+## Scene, Camera, and Light
 
 - It is very similar to a movie scene, which includes a camera and light.
 - Press the play button in the toolbar to see the scene in the game view.
 
-### What Happens in Play Mode
+![image84](images/image84.png)
+
+
+## What happens in Play Mode
 
 - When you press the play button you enable play mode.
 - Unity allows you to make changes when you are in play mode.
-- **The changes are temporary!**
-- **Any changes you make while in Play Mode, will revert to the pre-Play Mode position, once you leave Play Mode.**
 
-### Creating a New Scene
+- The changes are temporary!
+- Any changes you make while in Play Mode, will revert to the pre-Play Mode position, once you leave Play Mode.
+
+
+## Creating a New Scene
 
 1. Click on the Scene folder
 2. In the main project panel area, right click
-3. Select **Scene**
+3. Select Scene
 4. Name your Scene
-5. Press Enter
-6. With your Scene file selected press Enter or Double click on your Scene file to open
+5. Press enter
+6. With your Scene file selected Press enter or Double click on your Scene file to open
 
----
+![image96.gif](images/image96.gif)
+
 
 ## XR Setup
 
+
 ### Installing XR Interaction Toolkit
 
-1. Open Package Manager
-2. Delete Camera
-3. Drag **Complete XR Origin Set Up Prefab** to Hierarchy
-4. Open Project Settings
-5. Add **XR Device Simulator**
 
----
+#### Open Package Manager
 
-## Working with 3D Objects and Assets
+![image201](images/image201.png)
 
-To create a 3D Object select **GameObject > 3D Object > Basic Primitive...**
+![image208](images/image208.png)
+
+
+### Delete Camera
+
+![image6](images/image6.png)
+
+
+### Drag Complete XR Origin Set Up Prefab to Hierarchy
+
+![image158](images/image158.png)
+
+
+### Open Project Settings
+
+![image124](images/image124.png)
+
+
+### Add XR Device Simulator
+
+![image5](images/image5.png)
+
+
+# Working with 3D Objects and Assets
+
+```
+To create a 3D Object select GameObject > 3D Object > Basic Primitive …..
+```
 
 | Cube | Sphere | Capsule | Cylinder | Plane | Quad |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
+| ![image41](images/image41.png) | ![image41](images/image41.png) | ![image41](images/image41.png) | ![image41](images/image41.png) | ![image41](images/image41.png) | ![image41](images/image41.png) |
 
-### Placing the Cube
+![image180](images/image180.png)
+
+
+## Placing the Cube
 
 When you create a 3D object Unity will place it within the view.
 
 1. Select the Cube in the hierarchy
-2. In the inspector set the position **X: 0, Y: 0, Z: 0**
+2. In the inspector set the position X : 0 Y : 0 Z : 0
 
-### Canvas vs 3D World View
+![image132](images/image132.png)
 
-One of the most confusing things about Unity is the relationship between the Canvas and your 3D world. When you place the cube at position 0,0,0, you are placing the cube at the 3D world origin point. This is also the bottom corner of the Canvas.
 
-- **Origin Point: 0,0,0** = Bottom corner of the canvas
-- **Y** = vertical axis
-- **X** = horizontal axis
-- **Z** = depth axis
+## Canvas vs 3D World View
 
-### Moving, Rotating, and Scaling 3D Objects
+```
+One of the most confusing things about Unity is the relationship between the Canvas and your 3D world. When you place the cube at position 0,0,0. You are placing the cube at the 3D world origin point. This is also the bottom corner of the Canvas.
+```
 
-#### Move Tool
 
-Use the move tool to place items around your 3D world. Use your mouse to select the ends of the arrows and drag to move the cube.
-- 🟢 **Green** = Y axis
-- 🔴 **Red** = X axis
-- 🔵 **Blue** = Z axis
+## Moving, Rotating, and Scaling 3D Objects
 
-#### Rotate Tool
 
-Use the rotate tool to rotate objects. Place your cursor over the Red circle to rotate around the X axis, Green circle to rotate around the Y axis, or Blue circle to rotate around the Z axis.
+### Move tool
 
-#### Scale Tool
+Use the move tool to place items around your 3D world. Use your mouse to select the ends of the arrows and drag to move the cube. Green for the Y, Red for the X, and Blue for the Z.
 
-Use the scale tool to make objects larger or smaller. Use your mouse to select the ends cubes and drag to scale the cube. The middle cube scales the entire object.
-- 🟢 **Green** = Y axis
-- 🔴 **Red** = X axis
-- 🔵 **Blue** = Z axis
+![image97](images/image97.png)
 
-### Going Beyond Primitives: Using Assets
 
-Unity has a marketplace where you can purchase or download assets, tools, and other resources. **To download assets you will need a Unity account.**
+### Rotate tool
 
-[https://assetstore.unity.com](https://assetstore.unity.com/)
+Use the rotate tool to rotate objects. Place your cursor over the Red circle, to rotate around the X axis, Green circle to rotate around the Y axis, or Blue circle to rotate around the Z axis.
 
+![image4](images/image4.png)
+
+
+### Scale tool
+
+Use the scale tool to make objects larger or smaller. Use your mouse to select the ends cubes and drag to scale the cube. Green for the Y, Red for the X, and Blue for the Z. The middle cube scales the entire object.
+
+![image131](images/image131.png)
+
+
+## Going Beyond Primitives: Using Assets
+
+```
+Unity has a marketplace where you can purchase or download assets, tools, and other resources. To download assets you will need a unity account. https://assetstore.unity.com
 Try looking for:
+```
+
 - 3D
 - Free Assets
 
-#### Let's Download Some Assets
+![image22](images/image22.png)
 
-When you find an asset that you like click on the asset, then click on **Add to My Assets**.
 
-[Food Pack 3D Microgames Add-Ons](https://assetstore.unity.com/packages/3d/food-pack-3d-microgames-add-ons-163295)
+### Let’s download some assets
 
-#### Unity Will Prompt You to Open in Unity or Go to My Assets Page
+When you find an asset that you like click on the asset, then click on Add to My Assets
 
-Click on **Open in Unity**
+```
+https://assetstore.unity.com/packages/3d/food-pack-3d-microgames-add-ons-163295
+```
 
-#### Make Sure to Login the Unity Software
+![image127](images/image127.png)
 
-Unity uses your account to keep track of assets that have been purchased or downloaded.
 
-### Open Package Manager
+### Unity will prompt you to Open in Unity or Go to My Assets Page
 
-When you click Open in Unity it will automatically open the Package Manager. You can also open it by clicking **Window > Package Manager**. Press **Download**, then **Import**.
+Click on open in Unity
 
-> **If your package does not appear press the reset button**
+![image174](images/image174.png)
 
-#### Press or Select Which Items You Want to Import and Press the Import Button
 
-#### Navigate Through Your Assets Folder to Find Your Models
+### Make sure to login the Unity Software
 
-#### 3D Model and Texture
+Unity uses your account to keep track of assets that have been purchased or downloaded
+
+![image70](images/image70.png)
+
+
+## Open Package Manager
+
+When you click open in Unity it will automatically open the package manager. You can also open it by clicking Window > Package Manager. Press Download, then Import.![image27](images/image27.png)
+
+![image8](images/image8.png)
+
+![image137](images/image137.png)
+
+![image74](images/image74.png)
+
+
+#### If you package does not appear press the reset button
+
+
+### Press or select which items you want to import and press the import button
+
+![image18](images/image18.png)
+
+
+### Navigate through your assets folder to find your models
+
+![image103](images/image103.png)
+
+
+### 3D model and Texture
 
 A 3D model will contain various materials or textures to give it color and appearance. Expanding the arrow will show you all the materials, textures and base 3D model.
 
-#### Click and Drag the Model into Your Scene
+![image207](images/image207.png)
 
-#### Download and Import the Low Poly Simple Nature Pack
+![image200](images/image200.png)
 
-[Low Poly Simple Nature Pack](https://assetstore.unity.com/packages/3d/environments/landscapes/low-poly-simple-nature-pack-162153)
 
-#### Prefabs
+### Click and Drag the model into your scene
 
-A **Prefab** is a gameobject composed of multiple components. When downloading assets, some will come with a prefab folder. Click and drag those models to your scene.
+![image99.gif](images/image99.gif)
+
+
+### Download and Import the Low Poly Simple Nature pack
+
+```
+https://assetstore.unity.com/packages/3d/environments/landscapes/low-poly-simple-nature-pack-162153
+```
+
+![image164](images/image164.png)
+
+
+### Prefabs
+
+A Prefab is a gameobject composed of multiple components. When downloading assets, some will come with a prefab folder. Click and drag those models to your scene.
 
 Components can include:
+
 - Animations
 - Textures/Materials
 - Scripts
 - Colliders
 
----
+![]()
 
-## Adding UI Elements
 
-### Designing an Interface in the Scene
+# Adding UI Elements
 
-#### Setting a Background
 
-- Select the camera in the hierarchy
-- In the inspector, select **Clear Flags**
+## Designing an Interface in the Scene
 
-### (Graphical) User Interface (GUI/UI)
+
+### Setting a background
+
+1. Select the camera in the hierarchy
+2. In the inspector, select Clear Flags
+
+![image14](images/image14.png)
+
+
+## (Graphical) User Interface (GUI/UI)
 
 - UI allows users to interact with the app
 - UI elements: button, text (label), slider, progress bar, etc.
-- **Canvas**: Canvas is the container for UI elements. Every single UI element must be included within a Canvas for it to be rendered within a scene. Unity will do it for you if you don't put a UI element in a Canvas.
+- Canvas:
 
-### Create a XR UI Canvas in the Scene
+- Canvas is the container for UI elements. Every single UI element must be included within a Canvas for it to be rendered within a scene.
+- Unity will do it for you if you don’t put an UI element in a Canvas.
 
+
+## Create a XR UI Canvas in the Scene
+
+```
 The Canvas gameobject is a container that holds all user interface gameobjects.
+Unity menu -> GameObject -> UI -> Canvas
+```
 
-*Unity menu → GameObject → UI → Canvas*
+![image100](images/image100.png)
 
-### Canvas > Canvas > Render Mode
+
+## Canvas > Canvas > Render Mode
 
 The Render Mode determines how your canvas should look on the screen.
 
 1. Select Canvas in the hierarchy
 2. In the inspector, find the Canvas section
 
-| Render Mode | Description |
-|---|---|
-| **Screen Space – Overlay** | Places UI elements on the screen rendered on top of the scene. If the screen is resized or changes resolution, the Canvas will automatically change size to match. |
-| **Screen Space – Camera** | Similar to Screen Space - Overlay, but the Canvas is placed a given distance in front of a specified Camera. |
-| **World Space** | The Canvas will behave as any other object in the scene. |
+| Screen Space – Overlay: This render mode places UI elements on the screen rendered on top of the scene. If the screen is resized or changes resolution, the Canvas will automatically change size to match this.Screen Space – Camera: This is similar to Screen Space - Overlay, but in this render mode the Canvas is placed a given distance in front of a specified CameraWorld Space: In this render mode, the Canvas will behave as any other object in the scene.Documentation: https://docs.unity3d.com/2020.3/Documentation/Manual/UICanvas.html | ![image161](images/image161.png) |
+| --- | --- |
 
-📖 [Canvas Documentation](https://docs.unity3d.com/2020.3/Documentation/Manual/UICanvas.html)
 
-### Canvas > Canvas Scaler
+## Canvas > Canvas Scaler
 
-| Mode | Description |
-|---|---|
-| **Constant Pixel Size** | Positions and sizes of UI elements are specified in pixels on the screen. |
-| **Scale With Screen Size** | Positions and sizes can be specified according to the pixels of a specified reference resolution. |
-| **Constant Physical Size** | Positions and sizes of UI elements are specified in physical units, such as millimeters, points, or picas. |
+- Constant Pixel Size: Using the Constant Pixel Size mode, positions and sizes of UI elements are specified in pixels on the screen.
+- Scale With Screen Size: Using the Scale With Screen Size mode, positions and sizes can be specified according to the pixels of a specified reference resolution.
+- Constant Physical Size: Using the Constant Physical Size mode, positions and sizes of UI elements are specified in physical units, such as millimeters, points, or picas.
+- Documentation: https://docs.unity3d.com/2020.3/Documentation/Manual/script-CanvasScaler.html
 
-📖 [Canvas Scaler Documentation](https://docs.unity3d.com/2020.3/Documentation/Manual/script-CanvasScaler.html)
 
-### Add a Text to Canvas
+## Add a Text to Canvas
 
-1. With Canvas selected in Hierarchy
-2. Go to Unity Menu: **GameObject → UI → TextMeshPro**
-3. In this way, Text will be a child object of Canvas, which means it is included on a Canvas (see their relation in Hierarchy)
+| With Canvas selected in Hierarchygo to Unity Menu: GameObject -> UI -> TextMeshProIn this way, Text will be a child object of Canvas, which means it is included on a Canvas. (see their relation in Hierarchy)TextMeshPro - https://learn.unity.com/tutorial/working-with-textmesh-pro | ![image222](images/image222.png) |
+| --- | --- |
 
-📖 [TextMeshPro Tutorial](https://learn.unity.com/tutorial/working-with-textmesh-pro)
 
-### Import TMP Essentials
+## Import TMP Essentials
 
-### Center Anchor Point
 
-Position is relative to the center of the canvas: **(X: 0, Y: 0)**
+## Center Anchor Point
 
-### Top Left Anchor Point
+![image144](images/image144.png)
 
-In this example, the New Text is going to be always 100px right by -100px down away from the top left.
 
-![Anchor points diagram — showing center vs top-left anchor positioning in Unity canvas](images/anchor-points.png)
+## Top Left Anchor Point
 
-### TMP Text Object
+In this example, the New Text is going to be always 100px right by -100px down away from the top left
 
-![TMP Text Object inspector — Unity inspector panel showing TextMeshPro component settings](images/tmp-text-object.png)
+![image125](images/image125.png)
 
----
 
-## Changing the Skybox
+## TMP Text Object
 
-#### Resources
+![image19](images/image19.png)
 
-- [Types of Mapping](https://en.wikipedia.org/wiki/360_video_projection)
-- [https://www.manyworlds.run/](https://www.manyworlds.run/)
-- [EML Panoramic Image](https://drive.google.com/file/d/1vGsZtHsb55SVRBipMPKzB6IZHmk47xK_/view?usp=share_link)
 
-### Loading a Panoramic Image
+# Changing the Skybox
 
-1. Create a folder for your assets
-2. [EML Example Image](https://drive.google.com/file/d/1vGsZtHsb55SVRBipMPKzB6IZHmk47xK_/view?usp=share_link)
-3. In the folder, right click and import your panoramic image
-4. Right click ⟹ Create ⟹ **Material**
-5. In the shader box, select **Skybox**
-6. Select **Cubemap**
-7. Under Spherical, Select Texture, find and select texture
-8. **Window ⟹ Rendering ⟹ Lighting**
-9. Choose the **Environment Tab**, select **Skybox Material**, choose your material
 
-### Creating a Unity Video Player Scene
+### Resources
 
-*From [https://postproduction.emerson.edu/hc/en-us/articles/360021497813-360-Video-in-Unity](https://postproduction.emerson.edu/hc/en-us/articles/360021497813-360-Video-in-Unity)*
+- Types of Mapping - https://en.wikipedia.org/wiki/360_video_projection
+- https://www.manyworlds.run/
+- EML
 
-1. Import your 360° by selecting **Assets → Import New Asset...** from the menu bar and navigating to your video file.
-2. Create a new **Render Texture** by selecting **Assets → Create → Render Texture** from the menu bar.
-   - A render texture is a special type of texture that updates at runtime and serves as a destination for the video as it plays.
-   - Rename the Render Texture (e.g., "360 Render Texture")
-   - Select it and in the Inspector panel, change its resolution to match your video's resolution.
-3. Create a new **Material** by selecting **Assets → Create → Material** from the menu bar.
-   - Rename the Material (e.g., "360 Material")
-   - Select the 360 Material and in the Inspector panel, select **"Skybox → Panoramic"** from the Shader property.
-   - Drag the 360 Render Texture from the Project panel into the **"Spherical (HDR)"** property.
-4. Select **Window → Rendering → Lighting Settings** from the menu bar.
-   - Replace the "Default-Skybox" by dragging the 360 Material from the Project panel into the **"Skybox Material"** property.
-5. Create a new Game Object by selecting **GameObject → Create Empty** from the menu bar.
-   - Rename the newly created GameObject (e.g., "360 Game Object")
-   - With the 360 Game Object selected, choose **Component → Video → Video Player** from the menu bar.
-   - In the Inspector panel, drag the video footage into the **"Video Clip"** property and the 360 Render Texture into the **"Target Texture"** property.
+![image107](images/image107.png)
 
----
 
-## Adjusting Locomotion
+## Loading a Panoramic Image
 
-### Adjusting Gravity
+1. Create a folder for you assets
+
+1. Example Image -
+2. EML
+
+1. 
+2. In the folder, right click and import your panoramic image
+
+![image26](images/image26.png)
+
+![image189](images/image189.png)
+
+![image179](images/image179.png)
+
+1. Right click =>Create => material
+2. In the shader box, select skybox
+
+![image69](images/image69.png)
+
+1. Select Cubemap
+
+![image138](images/image138.png)
+
+1. Under Spherical, Select Texture, find and select texture
+
+![image193](images/image193.png)
+
+1. Window => Rendering => Lighting
+
+![image142](images/image142.png)
+
+1. Choose the Environment Tab, select Skybox Material, choose your material
+
+![image33](images/image33.png)
+
+
+## Creating a Unity Video Player Scene
+
+*Source: [https://postproduction.emerson.edu/hc/en-us/articles/360021497813-360-Video-in-Unity](https://postproduction.emerson.edu/hc/en-us/articles/360021497813-360-Video-in-Unity)*
+
+With your video prepared you’ll just need to create a new Unity scene to contain it in. This guide
+
+```
+assumes that you’ve just opened a brand new Unity project.
+```
+
+1. Import your 360° by selecting Assets → Import New Asset... from the menu bar and navigating to your video file.
+2. Create a new Render Texture by selecting Assets → Create → Render Texture from the menu bar.
+
+1. A render texture is a special type of texture that updates at runtime and in our case will serve as a destination for the video as it plays.
+
+1. Rename the Render Texture to something that identifies it, I chose “360 Render Texture.”
+2. Select the 360 Render Texture and in the Inspector panel, change its resolution to match your video’s resolution.
+
+1. 
+
+1. Create a new Material by selecting Assets → Create → Material from the menu bar.
+2. Materials define how a surface will be rendered based on the textures assigned to it. It will use the 360 Render Texture in this case.
+3. Rename the Material to something that identifies it, I chose “360 Material.”
+4. Select the 360 Material and in the Inspector panel, select “Skybox → Panoramic” from the Shader property.
+5. Drag the 360 Render Texture from the Project panel into the “Spherical (HDR)” property.
+6. Select Window → Rendering → Lighting Settings from the menu bar.
+7. Replace the “Default-Skybox” by dragging the 360 Material from the Project panel into the “Skybox Material” property.
+
+1. This makes the 360 video act as the all encompassing environment of the scene.
+
+1. Create a new Game Object by selecting GameObject → Create Empty from the menu bar.
+2. In the Hierarchy panel, rename the newly created GameObject to something that identifies it, I chose “360 Game Object.”
+3. With the 360 Game Object selected, choose Component → Video → Video Player from the menu bar.
+4. In the Inspector panel, drag the video footage from the Project panel into the “Video Clip” property and the 360 Render Texture into the “Target Texture” property.
+
+1. This caused the render texture to serve as the “screen” for the video within the scene.
+
+
+# Adjusting Locomotion
+
+
+## Adjusting Gravity
 
 By default, the XR Interaction toolkit enables gravity for your XR Rig, thus making you fall when you start your experiences. You can remove gravity, allowing you to stay floating, or add a ground plane to make sure you do not fall into the abyss.
 
-![Gravity settings — Unity inspector showing XR Rig locomotion gravity settings](images/gravity-settings.png)
+![image196](images/image196.png)
 
-### Setting Move Speed
 
-![Move speed settings — Unity inspector showing movement speed configuration](images/move-speed.png)
+## Setting Move Speed
 
----
+![image39](images/image39.png)
 
-## Understanding the Near-Far Interactor
+
+# Understanding the Near-Far Interactor
 
 The near-far interactor controls the interactions based on distance.
+How to Grab Objects in VR (Unity Near Far Interactor Tutorial)
 
-[How to Grab Objects in VR (Unity Near Far Interactor Tutorial)](https://www.youtube.com/watch?v=v_357e-OZbo)
 
-### Ray Distance
+## Important Near Far Interactor Settings
 
-![Ray distance diagram — Unity near-far interactor ray visualization](images/ray-distance.png)
+![image77](images/image77.png)
 
-### Important Near Far Interactor Settings
 
-![Near Far Interactor settings — Unity inspector showing interactor configuration panel](images/near-far-settings.png)
+### Enables UI Interactions with the Controller
 
-#### Enables UI Interactions with the Controller
+![image194](images/image194.png)
 
-![UI interaction toggle — Unity inspector showing UI interaction enable setting](images/ui-interaction.png)
 
-#### Enables if Objects Will Come Closer (near) or Stay in Their Relative Position (far)
+### Enables if objects will come closer(near) or stay in their relative position(far)
 
 | Far | Near |
-|---|---|
-| Object stays in place | Object moves toward user |
+| --- | --- |
+| ![image219](images/image219.png) | ![image88](images/image88.png) |
 
-![Near vs Far interaction diagram](images/near-far-diagram.png)
 
-#### Setting the Distance of the Casting Ray
+### Setting the Distance of the Casting Ray
 
-![Ray cast distance settings — Unity inspector showing ray distance configuration](images/ray-cast-distance.png)
+![image162](images/image162.png)
 
-#### Setting the Type of Ray
+
+### Setting the type of Ray
 
 | Cone Cast | Sphere Cast | Ray Cast |
-|---|---|---|
+| --- | --- | --- |
+| ![image188](images/image188.png) | ![image167](images/image167.png) | ![image101](images/image101.png) |
 
-### Hide Canvas Element with Button Click
 
-Create a canvas (Start), panel, button (StartButton), and text (Project Information).
+## Hide Canvas Element with Button Click
 
-![Canvas hierarchy setup — Unity hierarchy showing canvas, panel, button structure](images/canvas-hierarchy.png)
+Create a canvas(Start), panel, button(StartButton), and text(Project Information)
 
-To hide a canvas, in the onclick select the Start canvas.
+![image205](images/image205.png)
 
-![OnClick canvas selection — Unity inspector showing onClick event configuration](images/onclick-canvas.png)
+To hide a canvas, in the onclick select the Start canvas
 
-Click **No Function ⟹ Canvas ⟹ bool enabled**
+![image93](images/image93.png)
 
-![bool enabled toggle — Unity inspector showing canvas enabled toggle via onClick](images/bool-enabled.png)
+```javascript
+Click No Function => Canvas => bool enabled
+```
 
-### Adding Gaussian Splats
+![image2](images/image2.png)
 
----
 
-## C# Scripts
+## Adding Gaussian Splats
 
-### What Can a Script Do?
+
+# C# Scripts
+
+
+## What can a script do?
 
 - Without programming, the designed interface or scene can only be static.
-- With programming, you can:
-  - Interact with user's input
-  - Make the scene change, objects move and change their characteristics
-  - Detect if something happens (e.g., if Mario jumps on top of a turtle) and design the result of that event (e.g., Mario gets more points)
-  - And many more...
+- With programming, you can do the followings:
 
-### Anatomy of Code
+- Interact with user’s input
+- Making the scene to change, objects to move and to change their characteristics
+- Detecting if something happens (i.e., if Mario jumps on top of a turtle) and designing the result of that event (i.e., Mario gets more points)
+- And many more...
 
-![Code anatomy diagram — diagram showing variables, functions, classes, and libraries nested hierarchy](images/code-anatomy.png)
 
-*["De Brazza's Monkey"](https://www.flickr.com/photos/26811962@N05/14398780995) by [Steve Wilson](https://www.flickr.com/photos/26811962@N05) is licensed under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)*
+## Anatomy of Code
 
-| Concept | Definition |
-|---|---|
-| **Variables** | Symbolic representations of numbers, letters, or words |
-| **Functions** | A modular block of code that can be called throughout your program. Functions use variables to add modularity. Contains: Variables |
-| **Class** | A collection of functions and variables that are interdependent and work together. Contains: Functions, Variables |
-| **Library** | A collection of classes that facilitate the implementation of specific tasks. Contains: Classes, Functions, Variables |
+![image105](images/image105.png)
 
-### Add a Text Box
+["De Brazza's Monkey"](https://www.flickr.com/photos/26811962@N05/14398780995) by [Steve Wilson - over 10 million views Thanks !!](https://www.flickr.com/photos/26811962@N05) is licensed under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/?ref=ccsearch&atype=rich)
 
-Add a text box: **GameObject > UI > TMP Text**
+![image109](images/image109.png)
 
-![TMP Text creation — Unity menu showing UI TMP Text creation step](images/tmp-text-creation.png)
 
-### Create a Script
+## Add a text box
 
-1. Right-click in the Project panel, with the Assets folder selected, select **Create → Folder** and name it `Scripts`
-2. Double-click Scripts folder, and right-click to **Create → C# Script**, and enter a name (e.g., `counter`)
+```
+Add a text box, GameObject>UI>TMP Text.
+## Create a Script
 
-### Attaching a C# Script
+- Right-click in the Project panel, with the Assets folder selected, select Create->Folder and name it Scripts.
+- Double-click Scripts folder, and right-click to Create -> C# Script, and enter a name i.e counter.
 
-Create an empty game object: **GameObject > Create Empty**
+![image178](images/image178.png)
 
-![Empty GameObject — Unity hierarchy showing empty game object creation](images/empty-gameobject.png)
 
-### Open Script
+## Attaching a C# Script
+Create an empty game object GameObject>Create Empty
+![image192.gif](images/image192.gif)
 
-Make sure your file name matches the public class name.
 
-### Data Types in C# (and Other Programming Languages)
+## Open Scriptcsharp
+Make sure your file name matches the public class
+```
 
-![C# data types chart — table showing common C# data types with examples](images/data-types.png)
+| ![image153](images/image153.png) | ![image28](images/image28.png) | ![image89](images/image89.png) |
+| --- | --- | --- |
 
-- Script Template — This is the default template for a Unity C# script
-- A code block is surrounded by a pair of `{ }`
+
+## Data Type in C# (and other programming languages)
+
+- Script TemplateThis is the default template for a Unity C# script
+- A code block is surrounded by a pair of { }
 - A class needs its own block
 - A function also needs its own block
 
-| Scope | Description |
-|---|---|
-| Scope of the class/script | Outermost block |
-| Scope of `Start()` | Runs once at initialization |
-| Scope of `Update()` | Runs every frame |
+![image130](images/image130.png)
 
-![Unity C# script template — default MonoBehaviour template with Start and Update methods](images/script-template.png)
+![image17](images/image17.png)
 
----
 
 ## Hide Canvas with Button Click with Script
 
-1. Create a Canvas, Panel, Text (TMP), Button
-2. Set the Render Mode ⟹ **World Space**
-3. Set the X: -700, Y: 0, Z: -200, Width: 400, Height: 300
-4. Additional Shader Channel: TexCoord1, Normal, Tangent
-5. Rename gameobjects
-6. Add Empty GameObject ⟹ Rename to `Script`
-7. Create C# script ⟹ Name `openclosepanel`
+1. Create a Canvas, Panel, Text(TMP) Button
 
-### Script
+1. Set the Render Mode => World space
+2. Set the X : -700 Y : 0 Z : -200 Width : 400 Height : 300
+3. Additional Shader Channel : TexCoord1, Normal, Tangent
 
-```csharp
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
-using UnityEngine.UI;
+![image11](images/image11.png)
 
-public class openclosepanel : MonoBehaviour
-{
-    public Canvas moreinfo;
-    public Button moreinfobutton;
+1. Rename gameobjects
 
-    // Start is called before the first frame update
-    void Start()
-    {
-        moreinfobutton.onClick.AddListener(()=>{
-            moreinfo.enabled = false;
-        });
-    }
+1. 
 
-    // Update is called once per frame
-    void Update()
-    {       
-    }
-}
-```
+1. Add Empty Gameobject => Rename Script
+2. Create c# script => Name openclosepanel
 
-- Attach `moreinfo` (Canvas) and `closebutton` (Button)
+1. 
 
----
+1. Script
 
-## Open GameObject with XR Simple Interactable
+| using System.Collections;using System.Collections.Generic;using UnityEngine;using UnityEngine.UI;public class openclosepanel : MonoBehaviour{    public Canvas moreinfo;    public Button moreinfobutton;    // Start is called before the first frame update    void Start()    {        moreinfobutton.onClick.AddListener(()=>{            moreinfo.enabled = false;        });    }    // Update is called once per frame    void Update()    {           }} |
+| --- |
+
+1. Attach moreinfo (Canvas) and closebutton (Button)
+
+1. 
+
+
+## Open Gameobject with XR Simple Interactable
 
 1. Right click on moreinfo canvas gameobject, Create Empty Parent gameobject for moreinfo
-2. Rename `Moreinfoopenclose`
-3. Create a Cube: Position 0,150,200 — Scale 1,25,25
-4. Create Text (TMP):
-   - Position: 0,150,225
-   - Width: 20
-   - Height: 5
-   - Rotation: 0,-90,0
-   - Text: `open`
-   - Font: 100
-5. Rename cube ⟹ `moreinfoopencube` | Rename Text ⟹ `moreinfoopencubetext`
-6. Deselect **Mesh Renderer** from cube and text
-7. Add to Script `openclosepanel`:
 
-```csharp
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
-using UnityEngine.UI;
+![image15](images/image15.png)
 
-public class openclosepanel : MonoBehaviour
-{
-    public Canvas moreinfo;
-    public Button moreinfobutton;
-    public GameObject mioopencube;
-    public GameObject mioopentext;
+1. Rename Moreinfoopenclose
+2. Create a Cube Position  0,150,200 Scale 1,25,25
 
-    // Start is called before the first frame update
-    void Start()
-    {
-        moreinfobutton.onClick.AddListener(()=>{
-            moreinfo.enabled = false;
-            mioopencube.GetComponent<Renderer>().enabled = true;
-            mioopentext.GetComponent<Renderer>().enabled = true;
-        });
-    }
+![image120](images/image120.png)
 
-    // Update is called once per frame
-    void Update()
-    {       
-    }
-}
-```
+1. Create Text(tmp)
 
-8. Add component to `moreinfoopencube` ⟹ **XR Simple Interactable**
-9. Create Material
-10. Add Hover Entered and Exited
-11. Add Select Entered
+1. Position 0,150,225
+2. Width: 20
+3. Height: 5
+4. Rotation: 0,-90,0
+5. Text: open
+6. Font: 100
 
----
+![image62](images/image62.png)
 
-## Making Trigger Activate without Grabbing/Selecting
+1. Rename cube =>moreinfoopencube Rename Text => moreinfoopencubetext
+2. Deselect Mesh Renderer from cube and text
+3. Add to Script openclosepanel
 
-Select the Ray Interactor on the Controller and find **Allow Hovered Activate** under Selection Configuration.
+| using System.Collections;using System.Collections.Generic;using UnityEngine;using UnityEngine.UI;public class openclosepanel : MonoBehaviour{    public Canvas moreinfo;    public Button moreinfobutton;    public GameObject mioopencube;    public GameObject mioopentext;    // Start is called before the first frame update    void Start()    {        moreinfobutton.onClick.AddListener(()=>{            moreinfo.enabled = false;            mioopencube.GetComponent<Renderer>().enabled = true;            mioopentext.GetComponent<Renderer>().enabled = true;        });    }    // Update is called once per frame    void Update()    {           }} |
+| --- |
 
-![Allow Hovered Activate — Unity inspector showing the Ray Interactor Allow Hovered Activate setting](images/allow-hovered-activate.png)
+1. Add component to moreinfoopencube => XR Simple Interactable
 
----
+![image139](images/image139.png)
+
+1. Create Material
+2. Add Hover Entered and Exited
+
+![image72](images/image72.png)
+
+1. Add Select Entered
+
+![image79](images/image79.png)
+
+
+## Making trigger Activate without Grabbing/Selecting
+
+Select the Ray interactor on the Controller and Find Allow Hovered Activate under Selection Configuration
+
+![image12](images/image12.png)
+
 
 ## Adding the Trigger to Grab/Select Action
 
-Copy and paste the `triggerPressed` and the `trigger` into the **Select** and **Select Value** slots.
+Copy and paste the triggerPressed and the trigger into the Select and Select Value slots
 
-![Trigger to Select action — Unity inspector showing trigger input mapped to Select action](images/trigger-select-action.png)
+![image36](images/image36.jpg)
 
-### Creating New 360 Image Material
 
-[Courtyard Image](https://drive.google.com/file/d/1WNSH0duKvhRSeICrvb3scO6U3dLLzQx_/view?usp=share_link)
+### Creating new 360 image material
 
-![360 image material setup — Unity inspector showing skybox panoramic material configuration](images/360-material-setup.png)
 
-#### Add Hover and Activate Actions
+#### Courtyard Image
 
-![Hover and Activate actions — Unity inspector showing XR interactable hover and activate event slots](images/hover-activate-actions.png)
+![image183](images/image183.jpg)
 
-#### Link Materials and Text Objects to Script Variables
 
-![Script variable linking — Unity inspector showing material and text object linked to script fields](images/script-variable-link.png)
+### Add Hover and Activate actions
 
----
+![image65](images/image65.png)
 
-## Loading a New Scene
 
-![Scene loading setup — Unity hierarchy showing scene transition setup](images/scene-loading.png)
+### Link Materials and Text objects to script variables
 
-![Scene build settings — Unity build settings window with scenes listed](images/build-settings.png)
+![image90](images/image90.png)
 
-### Create `nextscene.cs` Script — Attach to Cube
 
-```csharp
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
-using UnityEngine.XR.Interaction.Toolkit;
-using UnityEngine.SceneManagement;
+## Loading a new scene
 
-public class nextscene : XRBaseInteractable
-{
-    public void changescene(){
-        SceneManager.LoadScene("credits");
-    }
-}
-```
+![image133](images/image133.jpg)
 
-#### Add Hover and Select Actions
+![image42](images/image42.png)
 
-On the select entered, link the nextscene object and add the `changescene` function.
 
-![Select entered action — Unity inspector showing nextscene object linked to Select Entered event](images/select-entered.png)
+### Create nextscene.cs script attach to cube
 
-#### Add Scene to Build Settings
+| using System.Collections;using System.Collections.Generic;using UnityEngine;using UnityEngine.XR.Interaction.Toolkit;using UnityEngine.SceneManagement;public class nextscene : XRBaseInteractable{    public void changescene(){        SceneManager.LoadScene("credits");    }} |
+| --- |
 
-![Add to build settings — Unity build settings window with Add Open Scenes button](images/add-to-build.png)
 
----
+### Add Hover and Select actions
 
-## Fix XR Origin Setup Bug for Multiple Scenes
+On the select entered, link the nextscene object and add the changescene function
 
-1. Create a new script called `DontDestroyOnLoad`
+![image177](images/image177.png)
+
+
+### Add Scene to build settings
+
+![image116](images/image116.jpg)
+
+
+## Fix XR Origin Setup Bug for multiple scenes
+
+1. Create a new script called "DontDestroyOnLoad."
 2. Copy + paste this code into that script:
 
-```csharp
 void Start()
+
 {
-    DontDestroyOnLoad(this.gameObject);
+DontDestroyOnLoad(this.gameObject);
 }
-```
 
-3. In your first scene, drag the new script onto the **"Complete XR Origin Set Up"** gameobject.
-4. In the rest of your scenes, turn off the **"Complete XR Origin Set Up"** gameobjects.
+1. In your first scene, drag the new script onto the "Complete XR Origin Set Up" gameobject.
+2. In the rest of your scenes, turn off the "Complete XR Origin Set Up" gameobjects.
+3. Now, when you play, the same XR Origin will persist across each new scene and it seems like that fixed the issue of not being able to interact at the start of each additional scene
 
-> Now, when you play, the same XR Origin will persist across each new scene and it seems like that fixed the issue of not being able to interact at the start of each additional scene.
-
----
 
 ## Coding Interactables
 
-[Code Link](https://drive.google.com/file/d/1-AqfAI93t3tM3KpPy-BX7in17cerFqF-/view?usp=sharing)
+Code Link
 
-```csharp
-using UnityEngine;
-using UnityEngine.XR.Interaction.Toolkit;
-using UnityEngine.XR.Interaction.Toolkit.Interactables;
+| using UnityEngine;using UnityEngine.XR.Interaction.Toolkit;using UnityEngine.XR.Interaction.Toolkit.Interactables;public class CodingInteractables : MonoBehaviour{    // Start is called once before the first execution of Update after the MonoBehaviour is created    void Start()    {       XRSimpleInteractable backChange = GetComponent<XRSimpleInteractable>();       //messagePrint.selectEntered.AddListener(PrintMessage);       messagePrint.selectEntered.AddListener((SelectEnterEventArgs arg)=>{        Debug.Log("Hello");        }    }    // Update is called once per frame    void Update()    {           }    void PrintMessage(SelectEnterEventArgs arg){        Debug.Log("Hello");    }} |
+| --- |
 
-public class CodingInteractables : MonoBehaviour
-{
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-       XRSimpleInteractable backChange = GetComponent<XRSimpleInteractable>();
-       // messagePrint.selectEntered.AddListener(PrintMessage);
-       messagePrint.selectEntered.AddListener((SelectEnterEventArgs arg)=>{
-           Debug.Log("Hello");
-       });
-    }
-
-    // Update is called once per frame
-    void Update()
-    {         
-    }
-
-    void PrintMessage(SelectEnterEventArgs arg){
-        Debug.Log("Hello");
-    }
-}
-```
-
----
 
 ## Extending XRBaseInteractable
 
-```csharp
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
-using UnityEngine.XR.Interaction.Toolkit;
+| using System.Collections;using System.Collections.Generic;using UnityEngine;using UnityEngine.XR.Interaction.Toolkit;public class extendingXRInteractable : XRBaseInteractable{    // Start is called before the first frame update    void Start()    {           }    // Update is called once per frame    void Update()    {         }    //https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.3/api/UnityEngine.XR.Interaction.Toolkit.XRInteractionUpdateOrder.UpdatePhase.html    public override void ProcessInteractable(XRInteractionUpdateOrder.UpdatePhase updatePhase)    {        base.ProcessInteractable(updatePhase);        if (updatePhase == XRInteractionUpdateOrder.UpdatePhase.Dynamic)        {            //Debug.Log("Is Hovered: " + isHovered);            //Debug.Log("Is Selected: " +isSelected);        }    }       protected override void OnHoverEntered(HoverEnterEventArgs args)    {        base.OnHoverEntered(args);        Debug.Log("Hover Entered");           }    protected override void OnHoverExited(HoverExitEventArgs args)    {        base.OnHoverExited(args);        Debug.Log("Hover Exited");           }    protected override void OnSelectEntered(SelectEnterEventArgs args)    {        base.OnSelectEntered(args);        Debug.Log("Select Entered");           }    protected override void OnSelectExited(SelectExitEventArgs args)    {        base.OnSelectExited(args);        Debug.Log("Select Exit");    }    protected override void OnActivated(ActivateEventArgs args)    {        base.OnActivated(args);        Debug.Log("Activated");           }    protected override void OnDeactivated(DeactivateEventArgs args)    {        base.OnDeactivated(args);        Debug.Log("Deactivated");    }} |
+| --- |
 
-public class extendingXRInteractable : XRBaseInteractable
-{
-    // Start is called before the first frame update
-    void Start()
-    {         
-    }
 
-    // Update is called once per frame
-    void Update()
-    {       
-    }
+## Changing 360 image
 
-    // https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.3/api/UnityEngine.XR.Interaction.Toolkit.XRInteractionUpdateOrder.UpdatePhase.html
-    public override void ProcessInteractable(XRInteractionUpdateOrder.UpdatePhase updatePhase)
-    {
-        base.ProcessInteractable(updatePhase);
-        if (updatePhase == XRInteractionUpdateOrder.UpdatePhase.Dynamic)
-        {
-            // Debug.Log("Is Hovered: " + isHovered);
-            // Debug.Log("Is Selected: " + isSelected);
-        }
-    }     
+| ![image29](images/image29.png) | ![image154](images/image154.jpg) |
+| --- | --- |
 
-    protected override void OnHoverEntered(HoverEnterEventArgs args)
-    {
-        base.OnHoverEntered(args);
-        Debug.Log("Hover Entered");         
-    }
 
-    protected override void OnHoverExited(HoverExitEventArgs args)
-    {
-        base.OnHoverExited(args);
-        Debug.Log("Hover Exited");         
-    }
+### Changing backgrounds with XRSimpleInteractable components
 
-    protected override void OnSelectEntered(SelectEnterEventArgs args)
-    {
-        base.OnSelectEntered(args);
-        Debug.Log("Select Entered");         
-    }
+Code Link
 
-    protected override void OnSelectExited(SelectExitEventArgs args)
-    {
-        base.OnSelectExited(args);
-        Debug.Log("Select Exit");  
-    }
+| using UnityEngine;using UnityEngine.XR.Interaction.Toolkit;using UnityEngine.XR.Interaction.Toolkit.Interactables;using TMPro;public class ChangeBackground : MonoBehaviour{    // Start is called once before the first execution of Update after the MonoBehaviour is created    [SerializeField] Material waves;    [SerializeField] Material courtyard;    [SerializeField] TMP_Text backText;    bool toogle = false;    void Start()    {       XRSimpleInteractable backChange = GetComponent<XRSimpleInteractable>();       //backChange.selectEntered.AddListener(PrintMessage);       backChange.selectEntered.AddListener((SelectEnterEventArgs arg)=>{        if(toogle == false){            toogle = true;            RenderSettings.skybox = courtyard;            backText.text = "Return to the Beach";        }else{            toogle = false;            RenderSettings.skybox = waves;            backText.text = "Return to courtyard";        }       });    }    // Update is called once per frame    void Update()    {           }    void PrintMessage(SelectEnterEventArgs arg){        Debug.Log("Hello");        RenderSettings.skybox = courtyard;    }} |
+| --- |
 
-    protected override void OnActivated(ActivateEventArgs args)
-    {
-        base.OnActivated(args);
-        Debug.Log("Activated");         
-    }
 
-    protected override void OnDeactivated(DeactivateEventArgs args)
-    {
-        base.OnDeactivated(args);
-        Debug.Log("Deactivated");  
-    }
-}
+### Create a new script called nextimage.cs with XRBaseInteractable
+
+```
+Nextimage.cs will be a XRBasInteractable extended script. I will attach to the nextimage sphere in the hierarchy. This script we will be using the OnSelectEntered to swap out materials and change the text. We will be using a swap boolean variable to keep track which image is loaded and swap it whenever selected.
 ```
 
----
+| using System.Collections;using System.Collections.Generic;using UnityEngine;using UnityEngine.XR.Interaction.Toolkit;using TMPro;public class nextimage : XRBaseInteractable{    public Material eml;    public Material courtyard;    bool swap = false;    public TMP_Text imageswaptext;       protected override void OnSelectEntered(SelectEnterEventArgs args)    {        base.OnSelectEntered(args);        Debug.Log("Select Entered");        if(swap == false){            RenderSettings.skybox = courtyard;            imageswaptext.text = "EML";            swap = true;        }else{            RenderSettings.skybox = eml;            imageswaptext.text = "Courtyard";            swap = false;        }           }} |
+| --- |
 
-## Changing 360 Image
 
-### Changing Backgrounds with XRSimpleInteractable Components
+# XR Grab Interactable
 
-[Code Link](https://drive.google.com/file/d/1-ESVPChM_NqIlxxHcSEuQiwSMyBWwE9h/view?usp=sharing)
+![image73](images/image73.png)
 
-```csharp
-using UnityEngine;
-using UnityEngine.XR.Interaction.Toolkit;
-using UnityEngine.XR.Interaction.Toolkit.Interactables;
-using TMPro;
+Spider Man Mode
 
-public class ChangeBackground : MonoBehaviour
-{
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    [SerializeField] Material waves;
-    [SerializeField] Material courtyard;
-    [SerializeField] TMP_Text backText;
-    bool toogle = false;
+![image217](images/image217.png)
 
-    void Start()
-    {
-       XRSimpleInteractable backChange = GetComponent<XRSimpleInteractable>();
-       // backChange.selectEntered.AddListener(PrintMessage);
-       backChange.selectEntered.AddListener((SelectEnterEventArgs arg)=>{
-           if(toogle == false){
-               toogle = true;
-               RenderSettings.skybox = courtyard;
-               backText.text = "Return to the Beach";
-           }else{
-               toogle = false;
-               RenderSettings.skybox = waves;
-               backText.text = "Return to courtyard";
-           }
-       });
-    }
+Use Dynamic Attach Mode On VS Off
 
-    // Update is called once per frame
-    void Update()
-    {         
-    }
+![image32](images/image32.png)
 
-    void PrintMessage(SelectEnterEventArgs arg){
-        Debug.Log("Hello");
-        RenderSettings.skybox = courtyard;
-    }
-}
+| ![image215](images/image215.png) | ![image94](images/image94.png) |
+| --- | --- |
+
+
+# Digital Twin/Simulation
+
+
+## What is a digital twin?
+
 ```
-
-### Create a New Script `nextimage.cs` with XRBaseInteractable
-
-`Nextimage.cs` will be a `XRBaseInteractable` extended script. Attach to the nextimage sphere in the hierarchy. This script will use `OnSelectEntered` to swap out materials and change the text. A swap boolean variable keeps track of which image is loaded and swaps it whenever selected.
-
-```csharp
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
-using UnityEngine.XR.Interaction.Toolkit;
-using TMPro;
-
-public class nextimage : XRBaseInteractable
-{
-    public Material eml;
-    public Material courtyard;
-    bool swap = false;
-    public TMP_Text imageswaptext;     
-
-    protected override void OnSelectEntered(SelectEnterEventArgs args)
-    {
-        base.OnSelectEntered(args);
-        Debug.Log("Select Entered");
-        if(swap == false){
-            RenderSettings.skybox = courtyard;
-            imageswaptext.text = "EML";
-            swap = true;
-        }else{
-            RenderSettings.skybox = eml;
-            imageswaptext.text = "Courtyard";
-            swap = false;
-        }         
-    }
-}
-```
-
----
-
-## XR Grab Interactable
-
-![XR Grab Interactable — Unity inspector showing XR Grab Interactable component settings](images/xr-grab-interactable.png)
-
-**Spider Man Mode** — Grab objects from a distance!
-
-![Spider Man grab mode — demonstration of grabbing objects from far away using XR](images/spider-man-mode.png)
-
-### Dynamic Attach Mode
-
-![Dynamic Attach Mode comparison — side by side showing On vs Off grab behavior](images/dynamic-attach-mode.png)
-
-| Dynamic Attach Mode Off | Dynamic Attach Mode On |
-|---|---|
-| Grabs always from center | Grabs from selection point |
-
----
-
-## Digital Twin / Simulation
-
-### What is a Digital Twin?
-
-*[https://www.ibm.com/topics/what-is-a-digital-twin](https://www.ibm.com/topics/what-is-a-digital-twin)*
-
+https://www.ibm.com/topics/what-is-a-digital-twin
 A digital twin is a virtual model designed to accurately reflect a physical object. The object being studied — for example, a wind turbine — is outfitted with various sensors related to vital areas of functionality.
 
-### Digital Twins vs. Simulations
 
-Although simulations and digital twins both utilize digital models to replicate a system's various processes, a digital twin is actually a virtual environment, which makes it considerably richer for study. The difference between digital twin and simulation is largely a matter of scale: While a simulation typically studies one particular process, a digital twin can itself run any number of useful simulations in order to study multiple processes. Simulations usually don't benefit from having real-time data.
+## Digital twins vs. simulations
 
-#### Articles About Digital Twins
+Although simulations and digital twins both utilize digital models to replicate a system’s various processes, a digital twin is actually a virtual environment, which makes it considerably richer for study. The difference between digital twin and simulation is largely a matter of scale: While a simulation typically studies one particular process, a digital twin can itself run any number of useful simulations in order to study multiple processes.The differences don’t end there. For example, simulations usually don’t benefit from having real-time data.
 
-[Azure Digital Twins Overview](https://learn.microsoft.com/en-us/azure/digital-twins/overview)
 
-![Azure Digital Twins — Microsoft Azure Digital Twins architecture diagram](images/azure-digital-twins.png)
+### Articles About Digital Twins
+https://learn.microsoft.com/en-us/azure/digital-twins/overview
+![image151](images/image151.png)
+Simulation/Digital Twin Experiences
+The Last Goodbye - https://www.oculus.com/experiences/rift/1973329179388804/
+ViewNaija - https://www.oculus.com/experiences/rift/1768015683272466/
+VR Rome -https://store.steampowered.com/app/964460/VR_Rome/
+Roma VR - https://store.steampowered.com/app/1876680/Roma_VR__Domus/
+```
 
-#### Simulation/Digital Twin Experiences
-
-- [The Last Goodbye](https://www.oculus.com/experiences/rift/1973329179388804/)
-- [ViewNaija](https://www.oculus.com/experiences/rift/1768015683272466/)
-- [VR Rome](https://store.steampowered.com/app/964460/VR_Rome/)
-- [Roma VR – Domus](https://store.steampowered.com/app/1876680/Roma_VR__Domus/)
-
----
 
 ## Adding Gravity
 
-![Gravity settings panel — Unity Rigidbody component showing gravity and mass settings](images/add-gravity.png)
+![image35](images/image35.png)
 
-![Physics material settings — Unity physics material configuration](images/physics-material.png)
+![image159](images/image159.png)
 
-![Gravity simulation — Unity scene showing object falling with gravity applied](images/gravity-simulation.png)
+![image108](images/image108.png)
 
----
 
 ## Probuilder
 
-Probuilder is a Unity package that allows you to create 3D models inside of Unity.
+Probuilder is a unity package that allows you to create 3D models inside of unity.
 
-![Probuilder toolbar — Unity Probuilder tool panel with modeling tools](images/probuilder-toolbar.png)
+![image3](images/image3.png)
 
-![Probuilder mesh — Unity scene showing a Probuilder created 3D mesh](images/probuilder-mesh.png)
+![image52](images/image52.png)
 
-### Adding a 3D Model
 
-![Adding 3D model with Probuilder — Unity workflow for adding geometry](images/probuilder-add-model.png)
+### Adding a 3D model
 
-### Apply a Material to Face
+![image80](images/image80.jpg)
 
-### Editing Textures
 
-![Texture editing — Unity texture editor showing UV mapping interface](images/texture-editing.png)
+### Apply a material to face
+
+
+### Editing textures
+
+![image82](images/image82.jpg)
+
 
 ### Understanding Unity Texture Mapping
 
-- [Rendering Mode](https://docs.unity3d.com/2023.1/Documentation/Manual/StandardShaderMaterialParameterRenderingMode.html)
-- [Albedo Color & Transparency](https://docs.unity3d.com/2023.1/Documentation/Manual/StandardShaderMaterialParameterAlbedoColor.html)
-- [Specular Mode: Specular](https://docs.unity3d.com/2023.1/Documentation/Manual/StandardShaderMaterialParameterSpecular.html)
-- [Metallic Mode: Metallic](https://docs.unity3d.com/2023.1/Documentation/Manual/StandardShaderMaterialParameterMetallic.html)
-- [Smoothness](https://docs.unity3d.com/2023.1/Documentation/Manual/StandardShaderMaterialParameterSmoothness.html)
-- [Normal Map (Bump Mapping)](https://docs.unity3d.com/2023.1/Documentation/Manual/StandardShaderMaterialParameterNormalMap.html)
-- [Height Map (Parallax Mapping)](https://docs.unity3d.com/2023.1/Documentation/Manual/StandardShaderMaterialParameterHeightMap.html)
-- [Occlusion Map](https://docs.unity3d.com/2023.1/Documentation/Manual/StandardShaderMaterialParameterOcclusionMap.html)
-- [Emission](https://docs.unity3d.com/2023.1/Documentation/Manual/StandardShaderMaterialParameterEmission.html)
-- [Detail Mask & Maps](https://docs.unity3d.com/2023.1/Documentation/Manual/StandardShaderMaterialParameterDetail.html)
-- [The Fresnel Effect](https://docs.unity3d.com/2023.1/Documentation/Manual/StandardShaderFresnel.html)
+- Rendering Mode
+- Albedo Color & Transparency
+- Specular Mode: Specular
+- Metallic Mode: Metallic
+- Smoothness
+- Normal Map (Bump Mapping)
+- Height Map (Parallax Mapping)
+- Occlusion Map
+- Emission
+- Detail Mask & Maps
+- The Fresnel Effect
 
-[Quick Guide to 3D Textures](https://conceptartempire.com/texture-maps/)
 
-TV Model and textures — [2018 Flat Screen TV on Sketchfab](https://sketchfab.com/3d-models/2018-flat-screen-tv-d885976821324ceb8fa4f1fa569b0295)
+### Quick guide to 3D textures - https://conceptartempire.com/texture-maps/
 
-![TV texture mapping — Unity scene showing TV model with applied textures](images/tv-texture-mapping.png)
+```
+TV Model and textures - https://sketchfab.com/3d-models/2018-flat-screen-tv-d885976821324ceb8fa4f1fa569b0295
+```
 
----
+![image184](images/image184.jpg)
+
 
 ## Teleporting
 
-![Teleportation Area setup — Unity scene showing teleportation area component on floor plane](images/teleportation-area.png)
+![image45](images/image45.png)
 
-- Add a **Teleportation Area** to Floor — this will allow you to teleport around the floor using the grab button. For **Teleportation Provider** select the XR Origin.
+- Add a Teleportation Area to Floor, this will allow you to teleport around the floor, using the grab button. For Teleportation Provider select the XR Origin.
 
-- [Streaming Image Sequence](https://github.com/unity3d-jp/StreamingImageSequence/blob/dev/Documentation~/FeaturePlayingSequentialImages.md)
-- [Animating Sprites in Unity](https://mike-87852.medium.com/animating-sprites-in-unity-c0bab2ee1b5d)
+![image47](images/image47.png)
 
-![Sprite sheet — Unity sprite sheet showing sequential animation frames](images/sprite-sheet.png)
+![image54](images/image54.png)
 
-![Sprite editor — Unity sprite editor interface](images/sprite-editor.png)
+![image209](images/image209.png)
 
-[Introduction to Sprite Editor and Sheets](https://learn.unity.com/tutorial/introduction-to-sprite-editor-and-sheets#5ffbc6d4edbc2a0db6cc3186)
+```
+https://github.com/unity3d-jp/StreamingImageSequence/blob/dev/Documentation~/FeaturePlayingSequentialImages.md
+https://mike-87852.medium.com/animating-sprites-in-unity-c0bab2ee1b5d
+![image63](images/image63.png)
 
-### Teleporting Through Code
-
-```csharp
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
-
-public class Teleport : MonoBehaviour
-{
-    // Start is called before the first frame update
-    [SerializeField] GameObject origin;
-    [SerializeField] Transform home;
-    [SerializeField] Animator anim;
-
-    void Start()
-    {       
-    }
-
-    // Update is called once per frame
-    void Update()
-    {       
-    }
-
-    void OnTriggerEnter(Collider collision){
-        Debug.Log(collision.gameObject.name);
-        if(collision.gameObject.name == "corner"){
-            origin.gameObject.transform.position = home.position;
-        }else if(collision.gameObject.name == "Sphere"){
-            // StartCoroutine
-            StartCoroutine("Teleporting", 5.0f);
-        }
-    }
-
-    public void pokeTeleporting(){
-        StartCoroutine("Teleporting", 3.0f);
-    }
-
-    IEnumerator Teleporting(float interval){
-        // before
-        anim.Play("countdown");
-        yield return new WaitForSeconds(interval);
-        origin.gameObject.transform.position = home.position;
-        // after
-    }
-}
+![image60](images/image60.png)
+https://learn.unity.com/tutorial/introduction-to-sprite-editor-and-sheets#5ffbc6d4edbc2a0db6cc3186
 ```
 
----
+
+### Teleporting through Code
+
+| using System.Collections;using System.Collections.Generic;using UnityEngine;public class Teleport : MonoBehaviour{    // Start is called before the first frame update    [SerializeField] GameObject origin;    [SerializeField] Transform home;    [SerializeField] Animator anim;    void Start()    {           }    // Update is called once per frame    void Update()    {           }    void OnTriggerEnter(Collider collision){        Debug.Log(collision.gameObject.name);        if(collision.gameObject.name == "corner"){            origin.gameObject.transform.position = home.position;        }else if(collision.gameObject.name == "Sphere"){            //StartCoroutine            StartCoroutine("Teleporting", 5.0f);        }    }    public void pokeTeleporting(){        StartCoroutine("Teleporting", 3.0f);    }    IEnumerator Teleporting(float interval){        //before        anim.Play("countdown");        yield return new WaitForSeconds(interval);         origin.gameObject.transform.position = home.position;        //after    }} |
+| --- |
+
 
 ## Poking
 
-![Poke interactor — Unity XR Poke Interactor component in inspector](images/poke-interactor.png)
+![image129](images/image129.png)
 
-![Poke collider setup — Unity collider configuration for poke interaction](images/poke-collider.png)
+![image172](images/image172.png)
 
-![Poke interaction demo — Unity scene showing poke interaction with a button](images/poke-demo.png)
+![image145](images/image145.png)
 
-![Poke settings — Unity inspector showing poke interactor settings](images/poke-settings.png)
+![image92](images/image92.png)
 
-![Poke visual feedback — Unity scene showing visual response to poke](images/poke-visual.png)
+![image140](images/image140.png)
 
----
 
 ## Passthrough
 
-[Meta OpenXR Passthrough Setup](https://docs.unity3d.com/Packages/com.unity.xr.meta-openxr@2.1/manual/get-started/scene-setup.html)
-
-![Passthrough setup step 1 — Unity project settings showing Meta OpenXR passthrough configuration](images/passthrough-setup-1.png)
-
-![Passthrough setup step 2 — Unity OpenXR features panel with passthrough enabled](images/passthrough-setup-2.png)
-
-![Passthrough setup step 3 — Unity scene with passthrough camera background](images/passthrough-setup-3.png)
-
-![Passthrough setup step 4 — Unity inspector showing AR Foundation components](images/passthrough-setup-4.png)
-
-![Passthrough setup step 5 — Unity hierarchy with AR session and plane manager](images/passthrough-setup-5.png)
-
-![Passthrough setup step 6 — Unity scene view showing passthrough enabled in editor](images/passthrough-setup-6.png)
-
-### Spawn Cube from Controller
-
-To the right controller add this script:
-
-```csharp
-using UnityEngine;
-using UnityEngine.InputSystem;
-
-public class SpawnCube : MonoBehaviour
-{
-    // Start is called once before the first execution of Update after the MonoBehaviour is created     
-    public GameObject cubePrefab;
-    public float spawnSpeed = 2.0f;
-    public InputActionProperty inputAction;
-
-    void Start()
-    {         
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        if(inputAction.action.WasPressedThisFrame()){
-            GameObject spawnedCube = Instantiate(cubePrefab, transform.position, transform.rotation);
-            Rigidbody cubeRigidbody = spawnedCube.GetComponent<Rigidbody>();
-            cubeRigidbody.linearVelocity = transform.forward * spawnSpeed;
-        }
-    }
-}
+```
+https://docs.unity3d.com/Packages/com.unity.xr.meta-openxr@2.1/manual/get-started/scene-setup.html
 ```
 
-![Spawn cube setup — Unity inspector showing SpawnCube script with prefab and input action assigned](images/spawn-cube-setup.png)
+![image173](images/image173.png)
 
-![Spawn cube result — Unity scene showing spawned cubes in front of controller](images/spawn-cube-result.png)
+![image157](images/image157.png)
 
-### Show Classification
+![image21](images/image21.png)
 
-![Show classification — Unity inspector showing ARPlane classification filter script](images/show-classification.png)
+![image136](images/image136.png)
 
-```csharp
-using System.Collections.Generic;
-using System.Collections;
-using UnityEngine;
-using UnityEngine.XR.ARFoundation;
-using UnityEngine.XR.ARSubsystems;
+![image67](images/image67.png)
 
-public class ShowOnlyClassification : MonoBehaviour
-{
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    public ARPlaneManager planeManager;
-    public PlaneClassifications classifications;
+![image34](images/image34.png)
 
-    private void OnEnable(){
-        planeManager.planesChanged += SetupPlane;
-    }
+Spawn cube from controller
+To the right controller add this script.
 
-    private void SetupPlane(ARPlanesChangedEventArgs obj){
-        List<ARPlane> newPlanes = obj.added;
-        foreach(var item in newPlanes){
-            if(item.classifications == classifications){
-                //
-            }else{
-                Renderer itemRenderer = item.GetComponent<Renderer>();
-                Destroy(itemRenderer);
-            }
-        }
-    }    
+| using UnityEngine;using UnityEngine.InputSystem;public class SpawnCube : MonoBehaviour{    // Start is called once before the first execution of Update after the MonoBehaviour is created       public GameObject cubePrefab;    public float spawnSpeed = 2.0f;    public InputActionProperty inputAction;    void Start()    {           }    // Update is called once per frame    void Update()    {        if(inputAction.action.WasPressedThisFrame()){            GameObject spawnedCube = Instantiate(cubePrefab,transform.position, transform.rotation);            Rigidbody cubeRigidbody = spawnedCube.GetComponent<Rigidbody>();            cubeRigidbody.linearVelocity = transform.forward * spawnSpeed;        }    }} |
+| --- |
 
-    private void OnDisable(){
-        planeManager.planesChanged -= SetupPlane;
-    }
-}
+![image24](images/image24.png)
+
+![image146](images/image146.png)
+
+Show Classification
+
+![image190](images/image190.png)
+
+| using System.Collections.Generic;using System.Collections;using UnityEngine;using UnityEngine.XR.ARFoundation;using UnityEngine.XR.ARSubsystems;public class ShowOnlyClassification : MonoBehaviour{    // Start is called once before the first execution of Update after the MonoBehaviour is created    public ARPlaneManager planeManager;    public PlaneClassifications classifications;    private void OnEnable(){        planeManager.planesChanged += SetupPlane;    }    private void SetupPlane(ARPlanesChangedEventArgs obj){        List<ARPlane> newPlanes = obj.added;        foreach( var item in newPlanes){            if(item.classifications == classifications){                //            }else{                Renderer itemRenderer = item.GetComponent<Renderer>();                Destroy(itemRenderer);            }        }    }      private void OnDisable(){        planeManager.planesChanged -= SetupPlane;    }} |
+| --- |
+
 ```
+Good Tutorials
+https://www.youtube.com/watch?v=nyFRuN1CYAI
+https://www.youtube.com/watch?v=AInCyUOfrds
+https://www.youtube.com/watch?v=QPUV3LmscWE
+# Building your App
 
-#### Good Tutorials
 
-- [Tutorial 1](https://www.youtube.com/watch?v=nyFRuN1CYAI)
-- [Tutorial 2](https://www.youtube.com/watch?v=AInCyUOfrds)
-- [Tutorial 3](https://www.youtube.com/watch?v=QPUV3LmscWE)
+## Build Settings
 
----
 
-## Building Your App
+### Auto Graphics API Deselect
 
-### Build Settings
+![image118](images/image118.png)
 
-#### Auto Graphics API — Deselect
 
-![Auto Graphics API — Unity Player Settings showing Auto Graphics API unchecked](images/auto-graphics-api.png)
+### Android API Version
 
-#### Android API Version
+![image61](images/image61.png)
 
-![Android API version — Unity Player Settings showing Minimum API Level](images/android-api-version.png)
 
-#### Scripting Backend
+### Scripting Backend
 
-![Scripting backend — Unity Player Settings showing IL2CPP scripting backend](images/scripting-backend.png)
+![image187](images/image187.png)
 
-#### Target Architecture
 
-![Target architecture — Unity Player Settings showing ARM64 target architecture](images/target-architecture.png)
+### Target Architecture
 
-### Project Settings
+![image199](images/image199.png)
 
-![Project settings — Unity Project Settings overview panel](images/project-settings.png)
 
-#### Update OpenXR
+## Project Settings
 
-Open Packages folder, then `manifest.json`
+![image197](images/image197.png)
 
-![manifest.json — Unity Packages manifest.json file showing OpenXR package version](images/manifest-json.png)
 
-### Tips
+### Update OpenXR
 
-- If the headset does not connect, reset the USB debugging
+Open Packages folder, then manifest.json
 
----
+![image71](images/image71.png)
+
+
+## Tips
+
+- If the headset does not connect reset the  USB debugging
+
 
 ## Github for Unity
 
-[Github Desktop](https://desktop.github.com/download/)
+Github Desktop
 
-![GitHub Desktop — GitHub Desktop application showing Unity project repository](images/github-desktop.png)
+![image10](images/image10.png)
 
-### Important Files
 
-- `.gitignore` ⟹ Unity
+## Important filesjavascript
+.gitignore => Unity
+![image10](images/image10.png)
+Download .gitattributes
+```
 
-![gitignore — Unity .gitignore file content](images/gitignore.png)
+[Gitignore Alternate ](https://drive.google.com/file/d/13BO5BnwaA17epSV3cZhnSyfUfdzCDzww/view?usp=sharing)- if you want to have more than one project in your github repository
 
-- [Download .gitattributes](https://drive.google.com/file/d/17-RdXD-7afmc4ZB0R3taPsyxdX10TayC/view?usp=drive_link)
-- [Gitignore Alternate](https://drive.google.com/file/d/13BO5BnwaA17epSV3cZhnSyfUfdzCDzww/view?usp=sharing) — if you want to have more than one project in your github repository
 
-### Other Resources
+## Other Resources
 
-- [Oculus Setup for Mac](https://neerajjaiswal.com/how-to-setup-for-quest-2-development-on-mac-using-unity-without-bootcamp)
-- [Oculus Developer Settings](https://developer.oculus.com/documentation/unity/unity-conf-settings/)
-- [Oculus Integration](https://assetstore.unity.com/packages/tools/integration/oculus-integration-82022)
-- [Ambient CG Textures](https://ambientcg.com/)
+- Oculus Setup for Mac
+- https://developer.oculus.com/documentation/unity/unity-conf-settings/
+- https://assetstore.unity.com/packages/tools/integration/oculus-integration-82022
+- https://ambientcg.com/
+- 
 
----
 
 ## Hand Tracking
 
+
 ### Packages to Install (Package Manager)
 
-- **XR Plugin Management** — the foundation for configuring XR providers
-- **XR Interaction Toolkit** (`com.unity.xr.interaction.toolkit`) — your main toolkit; also import the **Starter Assets** and **Hands Interaction Demo** samples from its Samples tab
-- **XR Hands** (`com.unity.xr.hands`) — version 1.2.1 or newer (1.3.0 recommended); also import the **HandVisualizer** sample from its Samples tab
-- **Shader Graph** — required for the materials used on the rendered hands
+- XR Plugin Management — the foundation for configuring XR providers
+- XR Interaction Toolkit (com.unity.xr.interaction.toolkit) — your main toolkit; also import the Starter Assets and Hands Interaction Demo samples from its Samples tab
+- XR Hands (com.unity.xr.hands) — version 1.2.1 or newer (1.3.0 recommended) Unity; also import the HandVisualizer sample from its Samples tab
+- Shader Graph — required for the materials used on the rendered hands Unity
+
+
+---
+
 
 ### Build Settings
 
-Switch the platform to **Android** and select **ASTC** for texture compression.
+Switch the platform to Android and select ASTC for texture compression. [XR Dev Rob](https://blackwhale.dev/how-to-create-a-hand-tracking-app-using-unitys-xri/)
+
+
+---
+
 
 ### Project Settings → XR Plug-in Management
 
-- Enable **OpenXR** as the plug-in provider on the Android tab.
-- Under **OpenXR → OpenXR Feature Groups**, enable:
-  - **Hand Tracking Subsystem**
-  - **Meta Quest Support** *(only available in the Android tab)*
-  - **Meta Hand Tracking Aim**
-- Under **Interaction Profiles**, add:
-  - **Oculus Touch Controller Profile** (for fallback controller support)
-  - Optionally **Meta Quest Touch Pro Controller Profile**
+1. Enable OpenXR as the plug-in provider on the Android tab.
+2. Under OpenXR → OpenXR Feature Groups, enable:
+
+- Hand Tracking Subsystem
+- Meta Quest Support (only available in the Android tab) Unity
+- Meta Hand Tracking Aim
+
+1. Under Interaction Profiles, add:
+
+- Oculus Touch Controller Profile (for fallback controller support)
+- Optionally Meta Quest Touch Pro Controller Profile
+
+
+---
+
 
 ### Project Settings → Player (Android)
 
-- **Scripting Backend**: IL2CPP
-- **Target Architecture**: ARM64 (required for Quest)
-- **Minimum API Level**: Android 10 / API 29 (Quest 3 minimum)
-- **Graphics API**: OpenGLES3 or Vulkan (Vulkan preferred for Quest 3)
+- Scripting Backend: IL2CPP
+- Target Architecture: ARM64 Meta (required for Quest)
+- Minimum API Level: Android 10 / API 29 (Quest 3 minimum)
+- Graphics API: OpenGLES3 or Vulkan (Vulkan preferred for Quest 3)
+
+
+---
+
 
 ### Graphics / URP
 
-For Quest 3, the **Standalone Balanced Preset** and **Balanced URP Renderer Config** assets are a good baseline.
+For Quest 3, the Standalone Balanced Preset and Balanced URP Renderer Config assets are a good baseline — Quest 3 is higher-powered than Quest 2 so you have a bit more headroom than the Performant preset. [GitHub](https://github.com/Unity-Technologies/mr-example-meta-openxr)
+
+
+---
+
 
 ### Scene Setup
 
-The XR Interaction Toolkit includes `XRInputModalityManager`, which automatically toggles between hand tracking interactors and controller interactors. The Hand Visualizer GameObject uses the `HandVisualizer` sample component from XR Hands to visually render the hands.
+The XR Interaction Toolkit includes XRInputModalityManager, which automatically toggles between hand tracking interactors and controller interactors. The Hand Visualizer GameObject uses the HandVisualizer sample component from XR Hands to visually render the hands. [Unity](https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.5/manual/samples-hands-interaction-demo.html)
 
-Use the **XR Origin (XR Rig)** prefab from XR Interaction Toolkit's Starter Assets, which already includes the hand tracking GameObjects. Delete the default Main Camera since the rig provides its own.
+Use the XR Origin (XR Rig) prefab from XR Interaction Toolkit's Starter Assets, which already includes the hand tracking GameObjects. Delete the default Main Camera since the rig provides its own.
+
+
+---
+
 
 ### Project Validation (Important!)
 
-Navigate to **XR Plugin Management → Project Validation**. This tool will flag any missing or misconfigured settings. Run it and fix all errors.
+Navigate to XR Plugin Management → Project Validation. This tool will flag any missing or misconfigured settings. Run it and fix all errors — it applies required settings for the configured dependencies automatically. [Meta](https://developers.meta.com/horizon/documentation/unity/unity-isdk-getting-started-unityxr/)
+
+
+---
+
 
 ### Quick Checklist Summary
 
 | Setting | Value |
-|---|---|
+| --- | --- |
 | Platform | Android |
 | Texture Compression | ASTC |
 | XR Plugin | OpenXR |
@@ -1483,490 +1421,461 @@ Navigate to **XR Plugin Management → Project Validation**. This tool will flag
 | Architecture | ARM64 |
 | URP Preset | Balanced (Quest 3) |
 
----
 
-## Mud Foundation
+# Mud Foundation
 
-### Mud Scripts
 
-### How the Scripts Fit Together
+## Mud Scripts
+
+
+## How the Scripts Fit Together
 
 The scripts are organized in three layers. The bottom layer defines reusable tools, the middle layer sets up your scene objects, and the top layer handles input.
 
-**Foundation layer** (defines reusable tools):
+Foundation layer (defines reusable tools):     MudGUI.js                — defines MudText and MudButton (GUI elements)     RaycastInteractorObject.js — defines RayInteractor (hover/click logic)     XRRays.js                — defines makeRayLine / updateRayLine (visible controller rays) Scene setup layer (uses the foundation):     GUIElements.js     — creates the GUI objects (label, button, info panel)     HelperFunctions.js — utility functions like togglePanel     Interactables.js   — creates the scene objects (cube, sphere) and stores them in Maps Input layer (uses scene setup):     MouseRaycast.js — wires mouse input to interactors (desktop/browser)     XRRaycast.js    — wires XR controller input to interactors (headset)     XRRigMove.js    — moves the player rig with the left thumbstick
 
-| Script | Purpose |
-|---|---|
-| `MudGUI.js` | Defines `MudText` and `MudButton` (GUI elements) |
-| `RaycastInteractorObject.js` | Defines `RayInteractor` (hover/click logic) |
-| `XRRays.js` | Defines `makeRayLine` / `updateRayLine` (visible controller rays) |
+Scripts use #pragma import and #pragma export to share values across files. When a script imports from another, it gains access to that script's exported variables and functions.
 
-**Scene setup layer** (uses the foundation):
-
-| Script | Purpose |
-|---|---|
-| `GUIElements.js` | Creates the GUI objects (label, button, info panel) |
-| `HelperFunctions.js` | Utility functions like `togglePanel` |
-| `Interactables.js` | Creates the scene objects (cube, sphere) and stores them in Maps |
-
-**Input layer** (uses scene setup):
-
-| Script | Purpose |
-|---|---|
-| `MouseRaycast.js` | Wires mouse input to interactors (desktop/browser) |
-| `XRRaycast.js` | Wires XR controller input to interactors (headset) |
-| `XRRigMove.js` | Moves the player rig with the left thumbstick |
-
-Scripts use `#pragma import` and `#pragma export` to share values across files.
 
 ---
 
-### GUIElements.js
 
-This script creates the GUI elements used throughout the scene and stores them in a `Map` so other scripts can look them up by name.
+## GUIElements.js
 
-#### What it creates
+This script creates the GUI elements used throughout the scene and stores them in a Map so other scripts can look them up by name.
+
+
+### What it creates
 
 | Name | Type | Description |
-|---|---|---|
-| `statusLabel` | MudText | A read-only text box |
-| `actionButton` | MudButton | A clickable button |
-| `infoPanel` | MudText | A hidden info panel (starts invisible) |
+| --- | --- | --- |
+| statusLabel | MudText | A read-only text box |
+| actionButton | MudButton | A clickable button |
+| infoPanel | MudText | A hidden info panel (starts invisible) |
 
-#### How to Access GUI Elements from Another Script
+
+### How to access GUI elements from another script
 
 ```javascript
-#pragma import (GUIElements)  
-
+#pragma import (GUIElements)
 // Get the button
-const actionButton = GUIElements.get("actionButton");  
-
+const actionButton = GUIElements.get("actionButton");
 // Get the info panel
-const infoPanel = GUIElements.get("infoPanel");  
-
+const infoPanel = GUIElements.get("infoPanel");
 // Show or hide the info panel
-infoPanel.mesh.visible = true;  
-
+infoPanel.mesh.visible = true;
 // Change the text on the label
 const statusLabel = GUIElements.get("statusLabel");
 statusLabel.setText("New message here!");
-```
+### MudText — Creating a text panel
 
-#### MudText — Creating a Text Panel
-
-MudText renders text onto a flat 3D plane.
-
-```javascript
+MudText renders text onto a flat 3D plane. You pass it the name of a mesh already placed in your scene, and it uses that mesh for its position and size.javascript
 const label = MudText({
-    sceneMesh:       cast(scene.getObjectByName("myLabel"), THREE.Mesh),
-    text:            'Hello world',
-    textColor:       '#ffffff',
-    backgroundColor: '#111111',
-    borderColor:     '#444444',
+sceneMesh:           cast(scene.getObjectByName("myLabel"), THREE.Mesh),
+text:                'Hello world',
+textColor:           '#ffffff',
+backgroundColor: '#111111',
+borderColor:         '#444444',
 });
 ```
 
-##### Options
+
+#### Options
 
 | Option | Type | Default | Description |
-|---|---|---|---|
-| `sceneMesh` | THREE.Mesh | null | Scene mesh to borrow position and size from |
-| `text` | string | `''` | Initial text to display |
-| `textColor` | string | `'#ffffff'` | Text color as a CSS hex value |
-| `backgroundColor` | string | `'#222222'` | Background fill color |
-| `borderColor` | string | `'#555555'` | Border color |
-| `fontSize` | number | 48 | Font size in canvas pixels |
-| `resolution` | number | 512 | Canvas width in pixels (higher = sharper text) |
+| --- | --- | --- | --- |
+| sceneMesh | THREE.Mesh | null | Scene mesh to borrow position and size from |
+| text | string | '' | Initial text to display |
+| textColor | string | '#ffffff' | Text color as a CSS hex value |
+| backgroundColor | string | '#222222' | Background fill color |
+| borderColor | string | '#555555' | Border color |
+| fontSize | number | 48 | Font size in canvas pixels |
+| resolution | number | 512 | Canvas width in pixels (higher = sharper text) |
 
-##### Methods
 
-```javascript
-label.setText("Updated text")   // change the displayed text
-label.mesh.visible = false      // hide the panel
-label.mesh.visible = true       // show the panel
+#### Methods
+
 ```
+label.setText("Updated text")   // change the displayed text
+label.mesh.visible = false          // hide the panel
+label.mesh.visible = true           // show the panel
+### MudButton — Creating a clickable button
 
-#### MudButton — Creating a Clickable Button
-
-```javascript
+MudButton is a MudText that also responds to hover and click. It visually changes appearance when the cursor or controller ray is over it.javascript
 const btn = MudButton({
-    sceneMesh:            cast(scene.getObjectByName("myButton"), THREE.Mesh),
-    text:                 'Click Me',
-    textColor:            '#ffffff',
-    backgroundColor:      '#2255cc',
-    hoverBackgroundColor: '#4477ff',
-    borderColor:          '#99bbff',
-    hoverBorderColor:     '#ffffff',
+sceneMesh:                cast(scene.getObjectByName("myButton"), THREE.Mesh),
+text:                     'Click Me',
+textColor:                '#ffffff',
+backgroundColor:          '#2255cc',
+hoverBackgroundColor: '#4477ff',
+borderColor:              '#99bbff',
+hoverBorderColor:         '#ffffff',
 });
-
 // Assign what happens when clicked
 btn.onClick = (_hit) => {
-    console.log("Button was clicked!");
+console.log("Button was clicked!");
 };
-
 // Must be called every frame inside update():
 btn.update(raycast, isPressed, isReleased);
-```
-
-##### Methods
+#### Methods
 
 | Method | Description |
-|---|---|
-| `btn.setText("New Label")` | Change the button label |
-| `btn.hover()` | Manually trigger the hover appearance |
-| `btn.unhover()` | Revert to normal appearance |
-| `btn.update(raycast, isPressed, isReleased)` | Must be called every frame |
-| `btn.reset()` | Clear hover and press state |
+| --- | --- |
+| btn.setText("New Label") | Change the button label |
+| btn.hover() | Manually trigger the hover appearance |
+| btn.unhover() | Revert to normal appearance |
+| btn.update(raycast, isPressed, isReleased) | Must be called every frame |
+| btn.reset() | Clear hover and press state |
+
 
 ---
 
-### HelperFunctions.js
 
-A small utility module.
+## HelperFunctions.js
 
-#### togglePanel(panelObject)
+A small utility module. Currently exports one function.
+
+
+### togglePanel(panelObject)
 
 Flips the visibility of any 3D object. If it is visible, it hides it. If it is hidden, it shows it.
-
-```javascript
-#pragma import (togglePanel)  
-
+#pragma import (togglePanel)
 // Toggle a panel on or off
-togglePanel(myPanel.mesh);  
-
+togglePanel(myPanel.mesh);
 // Works on any scene object, not just GUI panels
 togglePanel(scene.getObjectByName("myObject"));
 ```
 
 | Parameter | Type | Description |
-|---|---|---|
-| `panelObject` | THREE.Object3D | Any scene object (mesh, group, or GUI panel) |
+| --- | --- | --- |
+| panelObject | THREE.Object3D | Any scene object (mesh, group, or GUI panel) |
+
 
 ---
 
-### Interactables.js
 
-Finds objects in the scene and organizes them into Maps so other scripts can look them up by name.
+## Interactables.js
 
-#### What it creates
+Finds objects in the scene and organizes them into Maps so other scripts can look them up by name. It also hides the text panels at startup.
 
-**RaycastObjects** — objects that can be hovered and clicked:
 
-| Key | Description |
-|---|---|
-| `RaycastObjects.get("cube")` | The cube mesh |
-| `RaycastObjects.get("sphere")` | The sphere mesh |
+### What it creates
 
-**ToggleObjects** — UI panels that can be shown or hidden:
+RaycastObjects — objects that can be hovered and clicked:
 
 | Key | Description |
-|---|---|
-| `ToggleObjects.get("cubeText")` | Text panel for the cube |
-| `ToggleObjects.get("sphereText")` | Text panel for the sphere |
+| --- | --- |
+| RaycastObjects.get("cube") | The cube mesh |
+| RaycastObjects.get("sphere") | The sphere mesh |
 
-> **Note:** Both text panels start hidden. `Interactables.js` calls `togglePanel()` on them when the scene loads.
+ToggleObjects — UI panels that can be shown or hidden:
 
-#### How to Use the Maps from Another Script
+| Key | Description |
+| --- | --- |
+| ToggleObjects.get("cubeText") | Text panel for the cube |
+| ToggleObjects.get("sphereText") | Text panel for the sphere |
+
+Note: Both text panels start hidden. Interactables.js calls togglePanel() on them when the scene loads.
+
+
+### How to use the Maps from another script
 
 ```javascript
-#pragma import (RaycastObjects, ToggleObjects)  
-
+#pragma import (RaycastObjects, ToggleObjects)
 // Get the cube to attach an interactor to it
-const cube = RaycastObjects.get("cube");  
-
+const cube = RaycastObjects.get("cube");
 // Show the text panel above the sphere
-ToggleObjects.get("sphereText").visible = true;  
-
+ToggleObjects.get("sphereText").visible = true;
 // Hide it again
 ToggleObjects.get("sphereText").visible = false;
 ```
 
-#### Adding Your Own Objects
+
+### Adding your own objects
+
+To make a new object interactable, place it in your scene editor, then register it in Interactables.js:
 
 ```javascript
-// Step 1: Place it in your scene editor
-
-// Step 2: Register it in Interactables.js
 const myBox = cast(scene.getObjectByName("myBox"), THREE.Object3D);
 RaycastObjects.set("myBox", myBox);
+Then create an interactor for it in MouseRaycast.js or XRRaycast.js (see below).
 
-// Step 3: Create an interactor in MouseRaycast.js or XRRaycast.js
-```
 
 ---
 
-### MouseRaycast.js
 
-Connects mouse input to the interactable objects.
+## MouseRaycast.js
 
-#### Lifecycle Functions
+Connects mouse input to the interactable objects. This is the main script for desktop and browser interaction.
+
+
+### Lifecycle Functions
+
+This script declares three special functions the engine calls automatically:
 
 | Function | When it runs |
-|---|---|
-| `startup()` | Once when the scene loads |
-| `update()` | Every frame |
-| `dispose()` | When the scene is torn down (cleanup) |
+| --- | --- |
+| startup() | Once when the scene loads |
+| update() | Every frame |
+| dispose() | When the scene is torn down (cleanup) |
 
-#### RayInteractor — the Core Hover/Click Tool
+Put input setup in startup(), per-frame logic in update(), and cleanup in dispose().
 
-```javascript
-const interactor = new RayInteractor(targetObject);  
 
-// Assign callbacks
+### RayInteractor — the core hover/click tool
+
+RayInteractor is the building block for detecting when a ray (from the mouse or a controller) hovers over or clicks on an object. You create one instance per object you want to interact with.javascript
+const interactor = new RayInteractor(targetObject);
+// Assign callbacks — these run automatically at the right time
 interactor.onEnter = (_hit) => { /* ray just entered the object */ };
 interactor.onHover = (_hit) => { /* ray is over the object, runs every frame */ };
 interactor.onExit  = (_hit) => { /* ray just left the object */ };
-interactor.onClick = (_hit) => { /* button pressed and released on the object */ };  
-
+interactor.onClick = (_hit) => { /* button pressed and released on the object */ };
 // Must be called every frame inside update():
 interactor.update(raycast, isPressed, isReleased);
-```
+The _hit parameter passed to callbacks is the intersection result. The most useful property is _hit.object — the actual mesh that was hit.
 
 | Method | Description |
-|---|---|
-| `update(raycast, isPressed, isReleased)` | Must be called every frame |
-| `reset()` | Clears hover and press state; fires onExit if needed |
+| --- | --- |
+| update(raycast, isPressed, isReleased) | Must be called every frame |
+| reset() | Clears hover and press state; fires onExit if needed |
 
-#### How MouseRaycast.js Wires Everything Together
 
-```javascript
+### How MouseRaycast.js wires everything togetherjavascript
 // Step 1 — create an interactor for the cube
-const cubeInteractor = new RayInteractor(RaycastObjects.get("cube"));  
-
+const cubeInteractor = new RayInteractor(RaycastObjects.get("cube"));
 // Step 2 — assign callbacks
 cubeInteractor.onEnter = (_hit) => { domElement.style.cursor = 'pointer'; };
 cubeInteractor.onExit  = (_hit) => { domElement.style.cursor = 'default'; };
-cubeInteractor.onClick = (_hit) => { togglePanel(ToggleObjects.get("cubeText")); };  
-
-// Step 3 — startup
+cubeInteractor.onClick = (_hit) => { togglePanel(ToggleObjects.get("cubeText")); };
+// Step 3 — startup: begin listening for mouse input
 function startup() {
-    Input.mouse.start();
-}  
-
-// Step 4 — update
+Input.mouse.start();
+}
+// Step 4 — update: cast a ray each frame and feed it to each interactor
 function update() {
-    const mouseRaycast = Input.mouse.raycast(camera);
-    const isPressed    = () => Input.mouse.isButtonPressed(MouseButton.Left);
-    const isReleased   = () => Input.mouse.isButtonReleased(MouseButton.Left);  
-    cubeInteractor.update(mouseRaycast, isPressed, isReleased);
-}  
-
-// Step 5 — dispose
+const mouseRaycast = Input.mouse.raycast(camera);
+const isPressed        = () => Input.mouse.isButtonPressed(MouseButton.Left);
+const isReleased   = () => Input.mouse.isButtonReleased(MouseButton.Left);
+cubeInteractor.update(mouseRaycast, isPressed, isReleased);
+}
+// Step 5 — dispose: stop input and reset state
 function dispose() {
-    Input.mouse.stop();
-    cubeInteractor.reset();
+Input.mouse.stop();
+cubeInteractor.reset();
 }
 ```
 
-#### Mouse Input API
+
+### Mouse Input API
 
 | Call | Description |
-|---|---|
-| `Input.mouse.start()` | Begin capturing mouse events |
-| `Input.mouse.stop()` | Stop capturing mouse events |
-| `Input.mouse.raycast(camera)` | Returns a raycast from the current mouse position |
-| `Input.mouse.isButtonPressed(MouseButton.Left)` | True while the left button is held down |
-| `Input.mouse.isButtonReleased(MouseButton.Left)` | True the frame the left button is released |
+| --- | --- |
+| Input.mouse.start() | Begin capturing mouse events |
+| Input.mouse.stop() | Stop capturing mouse events |
+| Input.mouse.raycast(camera) | Returns a raycast from the current mouse position |
+| Input.mouse.isButtonPressed(MouseButton.Left) | True while the left button is held down |
+| Input.mouse.isButtonReleased(MouseButton.Left) | True the frame the left button is released |
+
 
 ---
 
-### XRRaycast.js
 
-The XR equivalent of MouseRaycast.js. Connects left and right XR controllers to the interactable objects.
+## XRRaycast.js
 
-#### Ray Line Helpers (from XRRays.js)
+The XR equivalent of MouseRaycast.js. Connects left and right XR controllers to the interactable objects, and draws a visible ray line coming out of each controller.
 
-##### makeRayLine(color, length)
+
+### Ray Line Helpers (from XRRays.js)
+
+
+#### makeRayLine(color, length)
+
+Creates a colored line in the scene that represents a controller's ray beam.
 
 ```javascript
 const leftRay  = makeRayLine(0x0000FF);  // blue ray
 const rightRay = makeRayLine(0xFF0000);  // red ray
-```
-
 | Parameter | Type | Default | Description |
-|---|---|---|---|
-| `color` | number | `0x0000ff` | Hex color (e.g. 0x0000FF for blue) |
-| `length` | number | 15 | Length of the ray in world units |
+| --- | --- | --- | --- |
+| color | number | 0x0000ff | Hex color (e.g. 0x0000FF for blue) |
+| length | number | 15 | Length of the ray in world units |
 
-Returns an object `{ line, length }` that you pass to `updateRayLine` every frame.
+Returns an object { line, length } that you pass to updateRayLine every frame.
 
-##### updateRayLine(rayLine, raycast)
 
-```javascript
+#### updateRayLine(rayLine, raycast)
+
+Updates the ray line's position and direction to match the controller's current pose. Call this every frame inside update().
 updateRayLine(leftRay, raycast);
 ```
 
-#### XR Controller Input API
+
+### XR Controller Input API
 
 | Call | Description |
-|---|---|
-| `Input.xr.start()` | Begin listening for XR controller input |
-| `Input.xr.stop()` | Stop listening |
-| `Input.xr.count()` | Number of active controllers (0, 1, or 2) |
-| `Input.xr.raycast(i)` | Raycast data for controller at index `i` |
-| `Input.xr.handedness(i)` | Returns `'left'` or `'right'` for controller `i` |
-| `Input.xr.axes(i)` | Thumbstick axes array for controller `i` |
-| `Input.xr.isButtonPressed(i, 0)` | True while the trigger is held on controller `i` |
-| `Input.xr.isButtonReleased(i, 0)` | True the frame the trigger is released on controller `i` |
+| --- | --- |
+| Input.xr.start() | Begin listening for XR controller input |
+| Input.xr.stop() | Stop listening |
+| Input.xr.count() | Number of active controllers (0, 1, or 2) |
+| Input.xr.raycast(i) | Raycast data for controller at index i |
+| Input.xr.handedness(i) | Returns 'left' or 'right' for controller i |
+| Input.xr.axes(i) | Thumbstick axes array for controller i |
+| Input.xr.isButtonPressed(i, 0) | True while the trigger is held on controller i |
+| Input.xr.isButtonReleased(i, 0) | True the frame the trigger is released on controller i |
 
-> **Note:** Button index `0` is the trigger on most XR controllers.
+Note: Button index 0 is the trigger on most XR controllers.
 
-#### How XRRaycast.js Wires Everything Together
+
+### How XRRaycast.js wires everything together
+
+Each interactable object gets two interactors — one for each hand.
 
 ```javascript
 const leftInteractor  = new RayInteractor(RaycastObjects.get("cube"));
-const rightInteractor = new RayInteractor(RaycastObjects.get("cube"));  
-
+const rightInteractor = new RayInteractor(RaycastObjects.get("cube"));
 leftInteractor.onClick  = (_hit) => { togglePanel(ToggleObjects.get("cubeText")); };
-rightInteractor.onClick = (_hit) => { togglePanel(ToggleObjects.get("cubeText")); };  
-
+rightInteractor.onClick = (_hit) => { togglePanel(ToggleObjects.get("cubeText")); };
 function startup() {
-    Input.xr.start();
-    leftRay  = makeRayLine(0x0000FF);
-    rightRay = makeRayLine(0xFF0000);
-}  
-
+Input.xr.start();
+leftRay  = makeRayLine(0x0000FF);
+rightRay = makeRayLine(0xFF0000);
+}
 function update() {
-    if (Input.xr.count() < 1) return;  // no controllers, skip  
-    for (let i = 0; i < Input.xr.count(); i++) {
-        const raycast = Input.xr.raycast(i);
-        const hand    = Input.xr.handedness(i);  
-        if (hand === 'left') {
-            updateRayLine(leftRay, raycast);
-            const lPressed  = () => Input.xr.isButtonPressed(i, 0);
-            const lReleased = () => Input.xr.isButtonReleased(i, 0);
-            leftInteractor.update(raycast, lPressed, lReleased);
-        }
-        if (hand === 'right') {
-            updateRayLine(rightRay, raycast);
-            const rPressed  = () => Input.xr.isButtonPressed(i, 0);
-            const rReleased = () => Input.xr.isButtonReleased(i, 0);
-            rightInteractor.update(raycast, rPressed, rReleased);
-        }
-    }
-}  
-
+if (Input.xr.count() < 1) return;  // no controllers, skip
+for (let i = 0; i < Input.xr.count(); i++) {
+const raycast = Input.xr.raycast(i);
+const hand        = Input.xr.handedness(i);
+if (hand === 'left') {
+updateRayLine(leftRay, raycast);
+const lPressed  = () => Input.xr.isButtonPressed(i, 0);
+const lReleased = () => Input.xr.isButtonReleased(i, 0);
+leftInteractor.update(raycast, lPressed, lReleased);
+}
+if (hand === 'right') {
+updateRayLine(rightRay, raycast);
+const rPressed  = () => Input.xr.isButtonPressed(i, 0);
+const rReleased = () => Input.xr.isButtonReleased(i, 0);
+rightInteractor.update(raycast, rPressed, rReleased);
+}
+}
+}
 function dispose() {
-    Input.xr.stop();
-    leftInteractor.reset();
-    rightInteractor.reset();
-    if (leftRay?.line)  scene?.remove(leftRay.line);
-    if (rightRay?.line) scene?.remove(rightRay.line);
+Input.xr.stop();
+leftInteractor.reset();
+rightInteractor.reset();
+if (leftRay?.line)  scene?.remove(leftRay.line);
+if (rightRay?.line) scene?.remove(rightRay.line);
 }
 ```
+
 
 ---
 
-### XRRigMove.js
 
-Moves the player through the scene using the left thumbstick. Movement stays flat (no flying).
+## XRRigMove.js
 
-#### How it works
+Moves the player through the scene using the left thumbstick. Movement is always relative to the direction the headset is facing, and stays flat (no flying up or down).
+
+
+### How it works
 
 ```javascript
-const MOVE_SPEED = 2.0;  // units per second  
-
+const MOVE_SPEED = 2.0;  // units per second
 function update(delta) {
-    if (Input.xr.count() < 1) return;  
-    for (let i = 0; i < Input.xr.count(); i++) {
-        if (Input.xr.handedness(i) !== 'left') continue;  // left controller only  
-        const axes    = Input.xr.axes(i);
-        const strafe  = axes[2];  // thumbstick left/right
-        const forward = axes[3];  // thumbstick up/down  
-        // _move is built from strafe and forward, then rotated to match headset facing
-        avatarRig.position.add(_move);
-    }
+if (Input.xr.count() < 1) return;
+for (let i = 0; i < Input.xr.count(); i++) {
+if (Input.xr.handedness(i) !== 'left') continue;  // left controller only
+const axes        = Input.xr.axes(i);
+const strafe  = axes[2];  // thumbstick left/right
+const forward = axes[3];  // thumbstick up/down
+// _move is built from strafe and forward, then rotated to match headset facing
+avatarRig.position.add(_move);
 }
-```
-
-#### Key Variables
+}
+### Key variables
 
 | Variable | Description |
-|---|---|
-| `MOVE_SPEED` | How fast the player moves in units per second |
-| `avatarRig` | The root XR rig — moving this moves the entire player |
-| `avatarPOV` | The headset/camera — used to get the current facing direction |
-| `delta` | Time in seconds since the last frame |
+| --- | --- |
+| MOVE_SPEED | How fast the player moves in units per second. Increase for faster movement. |
+| avatarRig | The root XR rig. Moving this object moves the entire player. |
+| avatarPOV | The headset/camera. Used to get the current facing direction. |
+| delta | Time in seconds since the last frame. Multiplying speed by delta keeps movement consistent regardless of frame rate. |
 
-#### Thumbstick Axis Layout
+
+### Thumbstick axis layout
 
 | Axis index | Meaning |
-|---|---|
-| `axes[2]` | Left/right strafe. Positive = move right. |
-| `axes[3]` | Forward/back. Positive = move backward. |
+| --- | --- |
+| axes[2] | Left/right strafe. Positive value = move right. |
+| axes[3] | Forward/back. Positive value = move backward. |
 
-#### Customizing Movement Speed
 
-```javascript
+### Customizing movement speed
+
+At the top of XRRigMove.js, change the constant:javascript
 const MOVE_SPEED = 2.0;   // default speed
 const MOVE_SPEED = 5.0;   // faster
 const MOVE_SPEED = 1.0;   // slower
-```
-
 ---
 
-### Quick Reference — Common Patterns
 
-#### Show or Hide a Panel When an Object is Clicked
+## Quick Reference — Common Patterns
 
-```javascript
+
+### Show or hide a panel when an object is clickedjavascript
 interactor.onClick = (_hit) => {
-    togglePanel(ToggleObjects.get("cubeText"));
+togglePanel(ToggleObjects.get("cubeText"));
 };
-```
-
-#### Change an Object's Color on Hover
-
-```javascript
+### Change an object's color on hoverjavascript
 interactor.onEnter = (_hit) => { _hit.object.material.color.set(0xff6600); };
 interactor.onExit  = (_hit) => { _hit.object.material.color.set(0xffffff); };
-```
-
-#### Update the Text on a Label
-
-```javascript
+### Update the text on a labeljavascript
 const label = GUIElements.get("statusLabel");
 label.setText("You clicked the cube!");
 ```
 
-#### Add a Brand New Interactable Object (3 Steps)
+
+### Add a brand new interactable object (3 steps)
+
+Step 1 — Name the object in your scene editor, e.g. "myBox"
+
+Step 2 — Register it in Interactables.js:
 
 ```javascript
-// Step 1 — Name the object in your scene editor, e.g. "myBox"
-
-// Step 2 — Register it in Interactables.js:
 const myBox = cast(scene.getObjectByName("myBox"), THREE.Object3D);
 RaycastObjects.set("myBox", myBox);
+```
 
-// Step 3 — Create an interactor in MouseRaycast.js or XRRaycast.js:
+**Step 3** — Create an interactor in MouseRaycast.js or XRRaycast.js:
+
+```javascript
 const myBoxInteractor = new RayInteractor(RaycastObjects.get("myBox"));
 myBoxInteractor.onClick = (_hit) => { console.log("myBox clicked!"); };
 // Then call myBoxInteractor.update(...) inside update() every frame
 // And call myBoxInteractor.reset() inside dispose()
 ```
 
----
-
 ## Linking Scenes
 
-### Add a Link to Your Scene
 
-This will allow you to connect between scenes when you paste a verse URL into the link URL area.
+### Add a link to your Scene
 
-![Add scene link — Mud/verse interface showing link URL input field for scene connection](images/scene-link.png)
+This will allow you to connect between scenes when you paste a verse URL into the link URL area
+
+![image160](images/image160.png)
+
 
 ### Enable Tour Mode
 
 This mode allows the host to transport all of the users to the different verses.
 
 1. Publish your verse in production.
-
-![Tour mode publish — verse publishing interface](images/tour-mode-publish.png)
+![image44](images/image44.png)
 
 2. Select Settings
+![image64](images/image64.png)
 
-![Tour mode settings — verse settings panel](images/tour-mode-settings.png)
+![image175](images/image175.png)
 
-![Tour mode options — verse tour mode toggle](images/tour-mode-options.png)
-
-![Tour mode enable — verse tour mode enabled confirmation](images/tour-mode-enable.png)
+![image115](images/image115.png)
