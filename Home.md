@@ -85,10 +85,8 @@ QuickTime VR (also known as QTVR) is an image file format developed by[ Apple In
 
 #### 2007
 
-```
 Google introduced Street View.
 Immersive Media was identified as the contractor that captured the imagery for four of the five cities initially mapped by Street View, using its patented dodecahedral camera array on a moving car.
-```
 
 
 #### 2010
@@ -154,9 +152,7 @@ Latency
 
 ## Virtual Reality
 
-```
 VR is the most widely known of these technologies. It is fully immersive, which tricks your senses into thinking you’re in a different environment or world apart from the real world. Using a head-mounted display (HMD) or headset, you’ll experience a computer-generated world of imagery and sounds in which you can manipulate objects and move around using haptic controllers while tethered to a console or PC.
-```
 
 
 ### Available Headsets
@@ -181,9 +177,7 @@ AR overlays digital information on real-world elements. Pokémon GO* is among th
 
 ## Mixed Reality
 
-```
 MR brings together real world and digital elements. In mixed reality, you interact with and manipulate both physical and virtual items and environments, using next-generation sensing and imaging technologies. Mixed Reality allows you to see and immerse yourself in the world around you even as you interact with a virtual environment using your own hands—all without ever removing your headset. It provides the ability to have one foot (or hand) in the real world, and the other in an imaginary place, breaking down basic concepts between real and imaginary, offering an experience that can change the way you game and work today.
-```
 
 
 ### Headsets
@@ -248,9 +242,7 @@ Parts Modeling
 
 ### Photogrammetry
 
-```
 Photogrammetry is the process of taking multiple images of an object or space and using specialized software to recreate a digital 3D object or space.
-```
 
 | ![image121](images/image121.png) | ![image221](images/image221.png) |
 | --- | --- |
@@ -299,11 +291,9 @@ These scanners use cameras to pick up the distance of pixels of Laser or Structu
 
 #### What is Nerf
 
-```
 From  https://blogs.nvidia.com/blog/2022/03/25/instant-nerf-research-3d-ai/
 Luma AI - https://lumalabs.ai/
 https://captures.lumalabs.ai/imagine
-```
 
 ![image95](images/image95.png)
 
@@ -476,9 +466,7 @@ When you create a 3D object Unity will place it within the view.
 
 ## Canvas vs 3D World View
 
-```
 One of the most confusing things about Unity is the relationship between the Canvas and your 3D world. When you place the cube at position 0,0,0. You are placing the cube at the 3D world origin point. This is also the bottom corner of the Canvas.
-```
 
 
 ## Moving, Rotating, and Scaling 3D Objects
@@ -645,8 +633,10 @@ The Render Mode determines how your canvas should look on the screen.
 1. Select Canvas in the hierarchy
 2. In the inspector, find the Canvas section
 
-| Screen Space – Overlay: This render mode places UI elements on the screen rendered on top of the scene. If the screen is resized or changes resolution, the Canvas will automatically change size to match this.Screen Space – Camera: This is similar to Screen Space - Overlay, but in this render mode the Canvas is placed a given distance in front of a specified CameraWorld Space: In this render mode, the Canvas will behave as any other object in the scene.Documentation: https://docs.unity3d.com/2020.3/Documentation/Manual/UICanvas.html | ![image161](images/image161.png) |
-| --- | --- |
+Screen Space – Overlay: This render mode places UI elements on the screen rendered on top of the scene. If the screen is resized or changes resolution, the Canvas will automatically change size to match this.Screen Space – Camera: This is similar to Screen Space - Overlay, but in this render mode the Canvas is placed a given distance in front of a specified CameraWorld Space: In this render mode, the Canvas will behave as any other object in the scene.
+
+Documentation: https://docs.unity3d.com/2020.3/Documentation/Manual/UICanvas.html
+![image161](images/image161.png) 
 
 
 ## Canvas > Canvas Scaler
@@ -659,8 +649,8 @@ The Render Mode determines how your canvas should look on the screen.
 
 ## Add a Text to Canvas
 
-| With Canvas selected in Hierarchygo to Unity Menu: GameObject -> UI -> TextMeshProIn this way, Text will be a child object of Canvas, which means it is included on a Canvas. (see their relation in Hierarchy)TextMeshPro - https://learn.unity.com/tutorial/working-with-textmesh-pro | ![image222](images/image222.png) |
-| --- | --- |
+With Canvas selected in Hierarchygo to Unity Menu: GameObject -> UI -> TextMeshProIn this way, Text will be a child object of Canvas, which means it is included on a Canvas. (see their relation in Hierarchy)TextMeshPro - https://learn.unity.com/tutorial/working-with-textmesh-pro 
+![image222](images/image222.png) 
 
 
 ## Import TMP Essentials
