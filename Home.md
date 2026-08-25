@@ -418,7 +418,9 @@ Modules are only necessary if you are building applications for a specific devic
 
 ![image201](images/image201.png)
 
-![image208](images/image208.png)
+![Select Packages](images/packagemangerxr.png)
+
+![import samples](images/importsamples.png)
 
 
 ### Delete Camera
