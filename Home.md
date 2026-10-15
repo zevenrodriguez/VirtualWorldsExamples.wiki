@@ -1092,19 +1092,388 @@ Use Dynamic Attach Mode On VS Off
 | --- | --- |
 
 
-# Digital Twin/Simulation
+# Digital Twins & Cultural Spaces
 
+*Why we recreate the places that matter, and how the capture pipeline works*
 
-## What is a digital twin?
+Course notes for a virtual worlds class. Adapted from the MUD Foundation XRCamp lesson of the same name. Quick-check answers are hidden under **Show answer**; click to reveal.
 
-```
-https://www.ibm.com/topics/what-is-a-digital-twin
-A digital twin is a virtual model designed to accurately reflect a physical object. The object being studied — for example, a wind turbine — is outfitted with various sensors related to vital areas of functionality.
+## Contents
 
+1. [What is a digital twin?](#1-what-is-a-digital-twin)
+2. [Notre-Dame Cathedral](#2-notre-dame-cathedral)
+3. [The Bamiyan Buddhas](#3-the-bamiyan-buddhas)
+4. [CyArk and Open Heritage 3D](#4-cyark-and-open-heritage-3d)
+5. [How it's made: photogrammetry, LiDAR, NeRF, Gaussian splatting](#5-how-its-made)
+6. [Exercise: Digital Twin Case Card](#6-exercise-digital-twin-case-card)
+7. [Wrap-up](#7-wrap-up)
+8. [Further reading](#further-reading)
+9. [Image credits](#image-credits)
 
-## Digital twins vs. simulations
+## Learning objectives
 
-Although simulations and digital twins both utilize digital models to replicate a system’s various processes, a digital twin is actually a virtual environment, which makes it considerably richer for study. The difference between digital twin and simulation is largely a matter of scale: While a simulation typically studies one particular process, a digital twin can itself run any number of useful simulations in order to study multiple processes.The differences don’t end there. For example, simulations usually don’t benefit from having real-time data.
+By the end of this session you should be able to:
+
+- Define "digital twin" and explain why someone would build one of a real place.
+- Describe at least two reasons cultural sites get digitally recreated: damage or loss, and access for people who cannot visit.
+- Compare photogrammetry, laser scanning (LiDAR), NeRF, and Gaussian splatting as capture methods, including what each is good and bad at.
+- Connect the decisions heritage teams make (what to capture, what to emphasize) to the decisions you make when you build a world.
+
+## Opening question
+
+A giant statue used to stand in an enormous niche carved into a cliff. It was destroyed on purpose. Today people can still explore it in 3D. **How is that possible?** Hold onto your guess; the answer is in [Section 3](#3-the-bamiyan-buddhas).
+
+---
+
+## 1. What is a digital twin?
+
+> A digital twin is a detailed copy of something real, accurate enough to test, study, or explore almost like the real thing.
+
+A digital twin is not a photo of a place. It is a copy detailed enough to explore.
+
+![Mission Control during the Apollo 13 mission, April 1970](images/apollo-13-mission-control.jpg)
+*Mission Control during the Apollo 13 mission, April 1970, home of an early physical "digital twin." NASA, public domain.*
+
+### Key facts
+
+- The idea started with NASA in the 1960s. Mission control kept an identical copy of the spacecraft on the ground to test fixes before telling astronauts what to do.
+- NASA gave the modern idea its official definition in 2010, and it has been used across science and engineering ever since.
+- Today digital twins model everything from factories and bridges to entire human organs.
+- A digital twin of a real place is usually built from thousands of photos, laser scans, or both combined.
+
+![A simulator used to train Apollo astronauts](images/apollo-simulator.jpg)
+*A simulator used to train Apollo astronauts and crews on the spacecraft's systems before flight. Public domain, via Picryl.*
+
+**Case: Apollo 13 (1970).** An oxygen tank exploded on the way to the Moon. Engineers on the ground used an exact physical copy of the spacecraft to test every possible fix before radioing instructions to the real astronauts.
+
+### Why make a twin?
+
+| Real thing | Its digital twin | Why someone made it |
+| --- | --- | --- |
+| A jet engine | A 3D model engineers can test without touching the real engine | To spot problems before they happen |
+| A famous cathedral | A precise 3D scan of every wall, arch, and carving | So the building can be studied, shared, or rebuilt if it is ever damaged |
+| A museum room | A 3D walk-through you can explore from anywhere | So anyone can visit, not just people who can travel there |
+| A building on your campus | The tour stop you might build in a virtual world | So a visitor who has never set foot in it still gets the tour |
+
+### A distinction worth keeping
+
+In engineering, "digital twin" often implies a model that stays connected to its physical counterpart through live data. In cultural heritage the term is used more loosely, usually for a high-fidelity *static record*. Neither is a virtual world in the usual sense: a twin is accountable to a real referent, while a virtual world does not have to be. Keep that difference in mind as you decide how faithful your own builds need to be.
+
+### Discussion
+
+- If you could build a digital twin of anything to test ideas safely before trying them for real, what would you choose?
+
+Learn more: [Digital twin (Wikipedia)](https://en.wikipedia.org/wiki/Digital_twin)
+
+---
+
+## 2. Notre-Dame Cathedral
+
+> A detailed scan made years before a disaster gave restorers an exact blueprint to rebuild by.
+
+![Notre-Dame Cathedral, February 2019](images/notre-dame-feb-2019.jpg)
+*Notre-Dame Cathedral in Paris, photographed in February 2019, two months before the fire. Lucas Werkmeister, CC BY 4.0.*
+
+### Key facts
+
+- Notre-Dame took nearly 100 years to build, starting in 1163.
+- Starting in 2010, art historian Andrew Tallon and a colleague laser-scanned the entire cathedral, collecting over one billion data points.
+- On April 15, 2019, a fire tore through the roof and destroyed the spire.
+- Restorers used Tallon's scan data as a resource while rebuilding. The cathedral reopened in December 2024.
+
+![The April 15, 2019 fire at Notre-Dame](images/notre-dame-fire-2019.jpg)
+*The April 15, 2019 fire that damaged Notre-Dame's roof and spire. GodefroyParis, CC BY-SA 4.0.*
+
+**He never knew.** Tallon did not scan Notre-Dame to prepare for a disaster. He was an art historian fascinated by how medieval builders achieved such precise architecture. He passed away in 2018, months before the fire, never knowing how important his scans would become.
+
+### Quick check
+
+**1. About how long did Notre-Dame take to build?**
+A. About 10 years  B. About 50 years  C. About 100 years  D. About 500 years
+
+<details><summary>Show answer</summary>
+
+**C.** Construction started in 1163 and took nearly 100 years.
+</details>
+
+**2. Who laser-scanned the whole cathedral starting in 2010?**
+A. A government survey team  B. Art historian Andrew Tallon  C. The original architects  D. A drone company
+
+<details><summary>Show answer</summary>
+
+**B.** Tallon and a colleague collected over one billion data points.
+</details>
+
+**3. What did restorers use while rebuilding after the 2019 fire?**
+A. Guesswork from memory  B. Tallon's laser scan data  C. The original 1163 blueprints  D. They did not rebuild it
+
+<details><summary>Show answer</summary>
+
+**B.** His scan became a key reference for the rebuild.
+</details>
+
+### Discussion
+
+- Should every important historic building be laser-scanned today, just in case? Why or why not? (Consider cost, access, and who decides what counts as "important.")
+
+Learn more: [Notre-Dame de Paris](https://en.wikipedia.org/wiki/Notre-Dame_de_Paris) · [Andrew Tallon](https://en.wikipedia.org/wiki/Andrew_Tallon)
+
+---
+
+## 3. The Bamiyan Buddhas
+
+> When the real thing is destroyed forever, old photos might be all that is left to rebuild it digitally.
+
+This is the answer to the opening question.
+
+![The Eastern Buddha of Bamiyan, before and after its destruction in 2001](images/bamiyan-before-after.jpg)
+*The Eastern Buddha of Bamiyan, before and after its destruction in 2001. Minahatithan, CC BY-SA 4.0.*
+
+### Key facts
+
+- Two enormous Buddha statues were carved into a cliff in Bamiyan, Afghanistan, around the 6th century: one about 38 meters tall, the other about 55 meters (roughly an 18-story building).
+- In March 2001, the Taliban destroyed both statues using anti-aircraft guns, mines, and explosives.
+- Almost no detailed 3D scans existed beforehand, so digital models have had to be pieced together from old tourist photos.
+- In 2015, a donated 3D projector displayed a glowing light image of one Buddha in the empty niche for one night.
+
+![The same statue photographed in 1928](images/bamiyan-1928.jpg)
+*The same statue, photographed in 1928, decades before it was destroyed. Hackin, Godard & Godard, public domain.*
+
+Because nobody expected the statues to disappear, nobody had carefully documented them in 3D ahead of time. Rebuilding a digital version afterward is like solving a puzzle using only whatever old snapshots happened to survive. A model built this way is an *interpretation*, not a measurement. Whoever builds it is making judgment calls about every gap.
+
+### Quick check
+
+**1. About how tall was the larger Bamiyan Buddha?**
+A. 18 meters  B. 35 meters  C. 55 meters  D. 90 meters
+
+<details><summary>Show answer</summary>
+
+**C.** Roughly 55 meters, about an 18-story building.
+</details>
+
+**2. How were the statues destroyed?**
+A. A slow landslide  B. An accidental fire  C. Deliberately, by the Taliban  D. An earthquake
+
+<details><summary>Show answer</summary>
+
+**C.** They were destroyed on purpose in March 2001, using anti-aircraft guns, mines, and explosives.
+</details>
+
+**3. How are digital models of the statues mostly being rebuilt today?**
+A. From official blueprints  B. From old tourist photos  C. From laser scans made before 2001  D. Nobody has rebuilt them
+
+<details><summary>Show answer</summary>
+
+**B.** Almost no scans existed beforehand, so old photos are the main source.
+</details>
+
+### Discussion
+
+- If you knew something might be destroyed someday, what would you want to document about it right now?
+
+Learn more: [Buddhas of Bamiyan](https://en.wikipedia.org/wiki/Buddhas_of_Bamiyan)
+
+---
+
+## 4. CyArk and Open Heritage 3D
+
+> A free 3D scan means anyone, anywhere, can explore a place they might never get to visit in person.
+
+![Preservationists laser-scanning the Ghazni Towers](images/ghazni-towers-scanning.jpg)
+*U.S. and Afghan preservationists laser-scan the historic Ghazni Towers in Afghanistan. U.S. Dept. of State / NPS, public domain.*
+
+### Key facts
+
+- CyArk is a nonprofit founded in 2003 by Ben Kacyra, an engineer who helped pioneer portable 3D laser scanning.
+- Its mission is to digitally record and share the world's most important heritage sites before they are damaged or lost.
+- Losses like the Bamiyan Buddhas are exactly the kind of disaster CyArk's work tries to help prevent from happening again.
+- In 2019, CyArk launched Open Heritage 3D, a free platform sharing downloadable 3D heritage data with the public.
+
+**One engineer's idea.** Kacyra helped invent the laser scanning technology used to protect heritage sites, then built a nonprofit around a simple idea: if a place cannot be saved from disaster, at least its data can be.
+
+![A point cloud, the raw data of a 3D laser scan](images/point-cloud-eisenhower-library.jpg)
+*A "point cloud," the raw data captured by a 3D laser scan, shown on screen. Matthewadams66, CC0.*
+
+### Sites you may meet in Open Heritage-style projects
+
+| Site | What the record looks like |
+| --- | --- |
+| Pompeii | A Roman city buried by a volcanic eruption in 79 AD, now explorable in 3D |
+| Chichén Itzá | An ancient Maya step-pyramid complex in Mexico, laser-scanned for preservation |
+| Mount Rushmore | Four U.S. presidents carved into a mountainside, captured in a detailed 3D scan |
+| Ghazni Towers | Historic towers in Afghanistan, laser-scanned by U.S. and Afghan preservationists together |
+
+![El Caracol at Chichén Itzá as a composite 3D laser scan](images/el-caracol-cyark-scan.jpg)
+*El Caracol at Chichén Itzá, shown as a composite 3D laser scan. CyArk, CC BY-SA 3.0.*
+
+![Mount Rushmore as a 3D scan](images/mount-rushmore-scottish-ten.jpg)
+*Mount Rushmore, 3D-scanned as part of the Scottish Ten digital heritage project. Historic Scotland / Scottish Government, CC BY 2.0.*
+
+![The forum at Pompeii with Vesuvius behind it](images/pompeii-forum-vesuvius.jpg)
+*The forum at Pompeii, with Vesuvius behind it. This is a photograph of the site, not of a scan in progress. Gary Todd, public domain.*
+
+### Discussion
+
+- Is exploring a 3D scan of a place "as good as" visiting in person? What is gained, and what is lost?
+
+Learn more: [CyArk (Wikipedia)](https://en.wikipedia.org/wiki/CyArk) · [CyArk](https://www.cyark.org/) · [Google Arts & Culture: Open Heritage](https://artsandculture.google.com/project/open-heritage)
+
+---
+
+## 5. How it's made
+
+> Whether it's a thousand photos or a million laser pings, the goal is the same: turn something real into something explorable.
+
+![A Matterport 3D scanner capturing a space](images/matterport-scanner.jpg)
+*A Matterport 3D scanner capturing a space for a virtual tour. Niranjan Ramamurthy, CC BY-SA 4.0.*
+
+### The two established methods
+
+- **Photogrammetry** stitches together many overlapping photos, calculating where each camera stood to find points in 3D space. Think of a flip-book of photos circling all the way around an object, except software turns it into a solid 3D shape.
+- **Laser scanning (LiDAR)** bounces laser light off surfaces and measures how long it takes to return, producing a *point cloud* of millions of precise 3D points. It works like echolocation, with light instead of sound.
+
+Photogrammetry is great at capturing color and fine detail. Laser scanning is better at capturing exact depth. Many real projects, including heritage scans, combine both methods to get the best of each.
+
+![A handheld LiDAR scanner in use at a historic site](images/csiro-zebedee-lidar.jpg)
+*A handheld LiDAR scanner ("Zebedee") in use at a historic site. CSIRO, CC BY 3.0.*
+
+### The newer, AI-driven methods
+
+Two newer approaches let a computer do most of the 3D-building work.
+
+- **NeRF (Neural Radiance Fields)** trains a neural network on a set of photos of a scene so it can synthesize views from camera positions nobody actually photographed. The scene lives inside the network rather than in a mesh, and it typically needs extra processing before it can be used as ordinary game-engine geometry.
+- **Gaussian splatting** (3D Gaussian Splatting) represents a scene as millions of small, soft, semi-transparent 3D blobs, each with position, size, orientation, color, and opacity. Because rendering is fast, splat scenes can be explored in real time, including in a web browser.
+
+![A garden rebuilt with Gaussian splatting](images/gaussian-splat-garden.jpg)
+*A garden rebuilt with Gaussian splatting. Look closely at the grass and leaves: the soft, painterly blur is what millions of small blobs look like up close. Óscar Mirás, CC BY-SA 4.0.*
+
+### Comparing the methods
+
+| Method | Input | Output | Strength | Weakness |
+| --- | --- | --- | --- | --- |
+| Photogrammetry | Many overlapping photos | Textured mesh | Color and fine surface detail | Struggles with shiny, transparent, or featureless surfaces |
+| LiDAR | Laser pulses | Point cloud | Exact depth and metric accuracy | Equipment cost; color and texture often come from separate photos |
+| NeRF | Photos | Implicit scene inside a neural network | Photo-real novel views | Heavy to train; not directly a mesh |
+| Gaussian splatting | Photos | Cloud of 3D Gaussians | Photo-real and real-time to render | Not directly a mesh; not suited to precise measurement |
+
+*The strengths and weaknesses for photogrammetry and LiDAR follow the source lesson. The NeRF and Gaussian splatting rows are general characterizations; the field is moving quickly, so check current tooling before relying on them for a project.*
+
+### So is old-school scanning done?
+
+Not yet, mostly. Laser scanning still gives the most exact measurements, which matters for rebuilding a real damaged building. For fast, photo-real previews, such as a virtual tour, AI reconstruction is quickly becoming a third option alongside photos and lasers.
+
+### Quick check
+
+**1. Which method uses AI to synthesize viewpoints nobody actually photographed?**
+A. Laser scanning  B. NeRF  C. A regular photo album  D. Sketching
+
+<details><summary>Show answer</summary>
+
+**B.** A NeRF learns from existing photos and generates views that were never actually taken.
+</details>
+
+**2. Which method builds a scene out of millions of tiny soft blobs instead of solid shapes?**
+A. Photogrammetry  B. Laser scanning  C. Gaussian splatting  D. Echolocation
+
+<details><summary>Show answer</summary>
+
+**C.** Those blobs are Gaussian splats. Up close they look blurry, but together they read as photo-real.
+</details>
+
+**3. Do most heritage teams rely fully on AI methods like NeRF and Gaussian splatting yet?**
+A. Yes, laser scanning is outdated now  B. Not yet; laser scanning is still trusted for exact measurements  C. No AI method has ever been used on a real site  D. Only for statues, never buildings
+
+<details><summary>Show answer</summary>
+
+**B.** AI reconstruction is catching up fast, but precise measurement work still leans on laser scans.
+</details>
+
+### Discussion
+
+- You are scanning a building on our campus for a virtual tour. Would you use photos, a laser scanner, the newer AI methods, or some combination? Why? What would your output be used for, and does that change the answer?
+
+Learn more: [Photogrammetry (Wikipedia)](https://en.wikipedia.org/wiki/Photogrammetry)
+
+---
+
+## 6. Exercise: Digital Twin Case Card
+
+Work in pairs. Choose one real case from this session (Bamiyan Buddhas, Notre-Dame Cathedral, or an Open Heritage site such as Pompeii, Chichén Itzá, or Mount Rushmore) and fill in the card below. Copy it into your own notes or issue.
+
+| Field | Your answer |
+| --- | --- |
+| Site name and location | |
+| Which reason(s) it needed a digital twin (damaged or at risk, already lost, hard to visit) | |
+| How it was probably made (photos stitched together, laser scanned, or a guess if it was never scanned before it was lost) | |
+| **One hotspot:** the one object or feature you would make clickable in a virtual tour of this site | |
+| What a visitor would learn there | |
+
+**Prompt if you are stuck:** if a visitor could only click on *one* thing at this site, what would make them say, "whoa, I didn't know that"?
+
+Be ready to share your hotspot with the class.
+
+---
+
+## 7. Wrap-up
+
+The job heritage experts do for a 2,000-year-old temple or a cathedral (deciding what is worth scanning, what is worth highlighting, what a visitor should notice first) is the same job you do when you build a world. Someone has to decide what is worth showing a visitor who cannot be there in person.
+
+### Quick check
+
+**1. Which of these is a real reason a place might get a digital twin?**
+A. It's boring  B. It could be lost or damaged  C. It has bad Wi-Fi  D. It's too small to matter
+
+<details><summary>Show answer</summary>
+
+**B.** Damage, loss, and hard-to-visit locations are the three reasons from this session.
+</details>
+
+**2. Which method builds a 3D model by bouncing light off surfaces?**
+A. Photogrammetry  B. Laser scanning  C. Sketching  D. Interviews
+
+<details><summary>Show answer</summary>
+
+**B.** Laser scanning (LiDAR) works like echolocation, but with light instead of sound.
+</details>
+
+### Exit questions
+
+1. In your own words, what is a digital twin?
+2. Name one real reason a place might get digitally recreated.
+3. Name the hotspot your pair chose for your case study, and why you picked it.
+4. Which real place would *you* want to be the one who digitally preserves it, and why?
+
+---
+
+## Further reading
+
+- [Digital twin](https://en.wikipedia.org/wiki/Digital_twin) · [Notre-Dame de Paris](https://en.wikipedia.org/wiki/Notre-Dame_de_Paris) · [Andrew Tallon](https://en.wikipedia.org/wiki/Andrew_Tallon) · [Buddhas of Bamiyan](https://en.wikipedia.org/wiki/Buddhas_of_Bamiyan) · [CyArk](https://en.wikipedia.org/wiki/CyArk) · [Photogrammetry](https://en.wikipedia.org/wiki/Photogrammetry) (Wikipedia)
+- [CyArk](https://www.cyark.org/)
+- [Google Arts & Culture: Open Heritage](https://artsandculture.google.com/project/open-heritage)
+- Primary sources for the AI methods: Mildenhall et al., "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis" (2020); Kerbl et al., "3D Gaussian Splatting for Real-Time Radiance Field Rendering" (2023). Verify citation details before quoting them.
+
+## Image credits
+
+All images are stored in [`images/`](images/). Wikimedia Commons images are linked to their file pages, which carry the full license and attribution record.
+
+| Image | Credit | License | Source |
+| --- | --- | --- | --- |
+| Apollo 13 Mission Control | NASA | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:1970_Mission_Control_Apollo_13.jpg) |
+| Apollo simulator training facility | Unknown (see source page) | Public domain, as stated by the source | [Picryl](https://picryl.com/media/simulator-apollo-general-a21e1f) |
+| Notre-Dame, February 2019 | Lucas Werkmeister | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_2019-02-16,_west_facade_01.jpg) |
+| Notre-Dame fire | GodefroyParis | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Notre-Dame_en_feu,_20h06.jpg) |
+| Bamiyan Buddha, before and after | Minahatithan | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Taller_Buddha_before_and_after_destruction.jpg) |
+| Bamiyan Buddha, 1928 | Hackin, Godard & Godard | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Buddha_taller_1928.jpg) |
+| Ghazni Towers scanning | U.S. Dept. of State / NPS | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:National_Park_Service_Architects_Document_the_Ghazni_Towers_in_Afghanistan.jpg) |
+| Point cloud | Matthewadams66 | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:3D_Point_Cloud_Overview_of_Milton_S._Eisenhower_Library,_Johns_Hopkins_University.jpg) |
+| El Caracol 3D scan | CyArk | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Caracol_cyark.jpg) |
+| Mount Rushmore 3D scan | Historic Scotland / Scottish Government | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:%27Scottish_Ten%27_project_(6447208801).jpg) |
+| Pompeii forum and Vesuvius | Gary Todd | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Pompeii_Ruins_Forum_(City_Business_Center)_%26_Mt._Vesuvius_(48440709246).jpg) |
+| Matterport scanner | Niranjan Ramamurthy | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Matterport_Pro2_Capturing_360_Panoramas_in_Phu_Quoc_Vietnam.jpg) |
+| Handheld LiDAR ("Zebedee") | CSIRO | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_1881_Zebedee_scanner_in_use_at_a_historic_location.jpg) |
+| Gaussian-splatted garden | Óscar Mirás | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Polycam_gaussian_splatting_exemplo.png) |
+
+Images were resized for this repository. CC BY-SA images remain under their original share-alike licenses.
 
 
 ### Articles About Digital Twins
